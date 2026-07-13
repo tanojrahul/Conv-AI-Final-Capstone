@@ -1,0 +1,3 @@
+# CrewAI pins many transitive deps; kept separate so the core API installs cleanly.
+-r requirements.txt
+crewai

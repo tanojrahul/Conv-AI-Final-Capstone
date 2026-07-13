@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+pydantic-settings
+sqlalchemy>=2.0
+psycopg[binary]
+pyjwt
+bcrypt
+email-validator
+pyyaml
+httpx
+google-genai
+openai
+langgraph
+langchain-core
+langsmith
+chromadb
