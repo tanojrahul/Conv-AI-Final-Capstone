@@ -1,0 +1,34 @@
+# CEFR-aligned level descriptors (paraphrased) and generation constraints.
+# Cambridge mapping: A2 Key, B1 Preliminary, B2 First, C1 Advanced.
+levels:
+  A1:
+    cambridge: "Pre-A2 / Starters–Flyers"
+    can_do: "Understands and uses familiar everyday expressions and very basic phrases; can introduce self and ask simple personal questions."
+    max_sentence_words: 9
+    passage_words: [40, 80]
+    difficulty_hint: "very short sentences, present tense, high-frequency words only"
+  A2:
+    cambridge: "A2 Key"
+    can_do: "Understands frequently used expressions about immediate needs (shopping, family, local area); communicates in simple routine tasks."
+    max_sentence_words: 13
+    passage_words: [80, 140]
+    difficulty_hint: "simple past/future, common connectors (and, but, because)"
+  B1:
+    cambridge: "B1 Preliminary"
+    can_do: "Understands main points on familiar matters; handles most travel situations; describes experiences, hopes and plans with brief reasons."
+    max_sentence_words: 18
+    passage_words: [140, 220]
+    difficulty_hint: "mixed tenses, opinions and reasons, some idioms explained"
+  B2:
+    cambridge: "B2 First"
+    can_do: "Understands the main ideas of complex text; interacts with fluency and spontaneity; writes clear detailed text and explains viewpoints."
+    max_sentence_words: 24
+    passage_words: [200, 320]
+    difficulty_hint: "abstract topics, passive voice, reported speech, nuanced vocabulary"
+  C1:
+    cambridge: "C1 Advanced"
+    can_do: "Understands demanding longer texts and implicit meaning; expresses ideas fluently and flexibly for social, academic and professional purposes."
+    max_sentence_words: 32
+    passage_words: [250, 400]
+    difficulty_hint: "complex structures, idiomatic and register-aware language"
+order: [A1, A2, B1, B2, C1]
