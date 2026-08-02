@@ -1,0 +1,119 @@
+# Rulebook: Telugu for English speakers.
+lang: te
+for_native: en
+rules:
+  - id: te.a1.script
+    cefr: A1
+    title: "Telugu script: vowels, consonants and vowel signs"
+    title_native: "Telugu script basics"
+    summary: "తెలుగు లిపిలో అచ్చులు (అ, ఆ, ఇ…), హల్లులు (క, గ, చ…) ఉంటాయి. హల్లుకు గుణింతం చేర్చి అక్షరం ఏర్పడుతుంది: క + ఆ = కా."
+    summary_native: "Telugu is an abugida: each consonant carries an inherent 'a' (క = ka). Vowel signs change it: కా (kā), కి (ki), కు (ku). Independent vowels (అ, ఆ, ఇ) start words."
+    examples:
+      - { target: "అమ్మ", native: "mother", transliteration: "amma" }
+      - { target: "కాకి", native: "crow", transliteration: "kāki" }
+      - { target: "పులి", native: "tiger", transliteration: "puli" }
+    common_errors:
+      - { wrong: "కక (for kāka)", right: "కాక", why: "The long vowel ā needs the vowel sign ా." }
+
+  - id: te.a1.sov
+    cefr: A1
+    title: "Word order: Subject – Object – Verb"
+    title_native: "Verb goes last"
+    summary: "తెలుగులో క్రియ వాక్యం చివర వస్తుంది: నేను అన్నం తింటాను."
+    summary_native: "Telugu puts the verb at the end. 'I eat rice' becomes 'I rice eat': నేను అన్నం తింటాను (nēnu annaṁ tiṇṭānu)."
+    examples:
+      - { target: "నేను అన్నం తింటాను.", native: "I eat rice.", transliteration: "nēnu annaṁ tiṇṭānu" }
+      - { target: "రవి పుస్తకం చదువుతాడు.", native: "Ravi reads a book.", transliteration: "ravi pustakaṁ chaduvutāḍu" }
+      - { target: "మేము క్రికెట్ ఆడతాము.", native: "We play cricket.", transliteration: "mēmu kriket āḍatāmu" }
+    common_errors:
+      - { wrong: "నేను తింటాను అన్నం.", right: "నేను అన్నం తింటాను.", why: "The verb (తింటాను) must come last." }
+
+  - id: te.a1.copula
+    cefr: A1
+    title: "No 'is' needed for identity"
+    title_native: "Dropping 'is/am/are'"
+    summary: "'ఇది పుస్తకం' — తెలుగులో 'is' అవసరం లేదు."
+    summary_native: "To say 'X is Y' (a noun), Telugu simply puts them side by side: ఇది పుస్తకం (idi pustakaṁ) = this is a book. For location or state, use ఉంది/ఉన్నాను (is/am present)."
+    examples:
+      - { target: "ఇది పుస్తకం.", native: "This is a book.", transliteration: "idi pustakaṁ" }
+      - { target: "నేను విద్యార్థిని.", native: "I am a student.", transliteration: "nēnu vidyārthini" }
+      - { target: "పుస్తకం బల్ల మీద ఉంది.", native: "The book is on the table.", transliteration: "pustakaṁ balla mīda undi" }
+    common_errors: []
+
+  - id: te.a1.pronouns_respect
+    cefr: A1
+    title: "Pronouns and respect: నువ్వు vs మీరు"
+    title_native: "Informal vs respectful 'you'"
+    summary: "నువ్వు స్నేహితులకు, చిన్నవారికి. మీరు పెద్దవారికి, తెలియనివారికి, గౌరవంగా."
+    summary_native: "Telugu has two 'you's: నువ్వు (nuvvu) for friends/younger people and మీరు (mīru) for elders, strangers or politeness. Verb endings change too."
+    examples:
+      - { target: "నువ్వు ఎలా ఉన్నావు?", native: "How are you? (informal)", transliteration: "nuvvu elā unnāvu?" }
+      - { target: "మీరు ఎలా ఉన్నారు?", native: "How are you? (respectful)", transliteration: "mīru elā unnāru?" }
+      - { target: "దయచేసి కూర్చోండి.", native: "Please sit down. (respectful)", transliteration: "dayachēsi kūrchōṇḍi" }
+    common_errors:
+      - { wrong: "నువ్వు ఎలా ఉన్నారు?", right: "మీరు ఎలా ఉన్నారు? / నువ్వు ఎలా ఉన్నావు?", why: "Pronoun and verb ending must match in respect level." }
+
+  - id: te.a1.postpositions
+    cefr: A1
+    title: "Postpositions: -లో, మీద, కి"
+    title_native: "Location endings come after the noun"
+    summary: "తెలుగులో 'in', 'on', 'to' పదం తర్వాత వస్తాయి: ఇంట్లో, బల్ల మీద, బడికి."
+    summary_native: "Where English says 'in the house', Telugu says 'house-in': ఇంట్లో (iṇṭlō). -కి/-కు means 'to': బడికి (baḍiki) = to school. మీద (mīda) = on."
+    examples:
+      - { target: "నేను హైదరాబాద్‌లో ఉంటాను.", native: "I live in Hyderabad.", transliteration: "nēnu haidarābād‌lō uṇṭānu" }
+      - { target: "అతను బడికి వెళ్తాడు.", native: "He goes to school.", transliteration: "atanu baḍiki veḷtāḍu" }
+      - { target: "పుస్తకం బల్ల మీద ఉంది.", native: "The book is on the table.", transliteration: "pustakaṁ balla mīda undi" }
+    common_errors:
+      - { wrong: "లో ఇల్లు", right: "ఇంట్లో", why: "The postposition attaches after the noun." }
+
+  - id: te.a2.verb_agreement
+    cefr: A2
+    title: "Verb endings agree with the subject"
+    title_native: "Verb endings"
+    summary: "క్రియ చివర కర్తను బట్టి మారుతుంది: వెళ్తాను, వెళ్తావు, వెళ్తాడు, వెళ్తుంది."
+    summary_native: "The verb ending shows who is doing the action: వెళ్తాను (I go), వెళ్తావు (you go), వెళ్తాడు (he goes), వెళ్తుంది (she/it goes), వెళ్తారు (they / you-respectful go)."
+    examples:
+      - { target: "నేను వెళ్తాను.", native: "I go / will go.", transliteration: "nēnu veḷtānu" }
+      - { target: "ఆమె వెళ్తుంది.", native: "She goes / will go.", transliteration: "āme veḷtundi" }
+      - { target: "వాళ్ళు వెళ్తారు.", native: "They go / will go.", transliteration: "vāḷḷu veḷtāru" }
+    common_errors:
+      - { wrong: "నేను వెళ్తాడు.", right: "నేను వెళ్తాను.", why: "With నేను (I) the ending is -ను." }
+
+  - id: te.a2.questions
+    cefr: A2
+    title: "Yes/no questions with -ఆ"
+    title_native: "Making a question with -ā"
+    summary: "వాక్యం చివర 'ఆ' చేరిస్తే ప్రశ్న అవుతుంది: వస్తారు → వస్తారా?"
+    summary_native: "Add the long vowel -ā (ా) to the end of a sentence to make a yes/no question: మీరు వస్తారు (you will come) → మీరు వస్తారా? (will you come?)."
+    examples:
+      - { target: "మీరు వస్తారా?", native: "Will you come?", transliteration: "mīru vastārā?" }
+      - { target: "నీకు టీ ఇష్టమా?", native: "Do you like tea?", transliteration: "nīku ṭī iṣṭamā?" }
+      - { target: "ఇది మీ ఇల్లా?", native: "Is this your house?", transliteration: "idi mī illā?" }
+    common_errors: []
+
+  - id: te.a2.past
+    cefr: A2
+    title: "Past tense"
+    title_native: "Talking about the past"
+    summary: "భూతకాలం: వెళ్ళాను, తిన్నాను, చూశాను."
+    summary_native: "Past tense uses a past stem plus the same person endings: వెళ్ళాను (I went), తిన్నాను (I ate), చూశాము (we saw)."
+    examples:
+      - { target: "నిన్న నేను మార్కెట్‌కి వెళ్ళాను.", native: "Yesterday I went to the market.", transliteration: "ninna nēnu mārkeṭ‌ki veḷḷānu" }
+      - { target: "మేము సినిమా చూశాము.", native: "We watched a film.", transliteration: "mēmu sinimā chūśāmu" }
+      - { target: "ఆమె అన్నం తిన్నది.", native: "She ate rice.", transliteration: "āme annaṁ tinnadi" }
+    common_errors: []
+
+  - id: te.a2.negation
+    cefr: A2
+    title: "Negation: లేదు and కాదు"
+    title_native: "Saying 'not'"
+    summary: "ఉనికి లేకపోతే 'లేదు', గుర్తింపు కాకపోతే 'కాదు'."
+    summary_native: "Use లేదు (lēdu) for 'there isn't / didn't' and కాదు (kādu) for 'is not (that thing)': ఇది పుస్తకం కాదు = this is not a book; ఇంట్లో ఎవరూ లేరు = nobody is home."
+    examples:
+      - { target: "ఇది పుస్తకం కాదు.", native: "This is not a book.", transliteration: "idi pustakaṁ kādu" }
+      - { target: "నా దగ్గర డబ్బు లేదు.", native: "I don't have money.", transliteration: "nā daggara ḍabbu lēdu" }
+      - { target: "నేను వెళ్ళలేదు.", native: "I didn't go.", transliteration: "nēnu veḷḷalēdu" }
+    common_errors:
+      - { wrong: "ఇది పుస్తకం లేదు.", right: "ఇది పుస్తకం కాదు.", why: "'Is not (identity)' uses కాదు." }
+
+global_lints: []

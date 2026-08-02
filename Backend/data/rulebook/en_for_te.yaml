@@ -1,0 +1,315 @@
+# Rulebook: English for Telugu speakers.
+# Authored rules are the source of truth; the generator retrieves them and the checker enforces `lints`.
+# Levels align to the CEFR (Council of Europe) and the Cambridge English scale; descriptions are our own wording.
+lang: en
+for_native: te
+rules:
+  - id: en.a1.be_verb
+    cefr: A1
+    title: "The verb 'to be' (am / is / are)"
+    title_native: "'ఉండు' క్రియ — am / is / are"
+    summary: "English always needs a form of 'be' to link a subject to a noun or adjective: I am, he/she/it is, we/you/they are."
+    summary_native: "తెలుగులో 'నేను విద్యార్థిని' అని చెప్తాం — మధ్యలో క్రియ అవసరం లేదు. కానీ ఇంగ్లీష్‌లో am / is / are తప్పనిసరి: I am, He/She/It is, We/You/They are."
+    examples:
+      - { target: "I am a student.", native: "నేను విద్యార్థిని." }
+      - { target: "She is happy.", native: "ఆమె సంతోషంగా ఉంది." }
+      - { target: "They are my friends.", native: "వాళ్ళు నా స్నేహితులు." }
+    common_errors:
+      - { wrong: "I student.", right: "I am a student.", why: "తెలుగులో క్రియ లేకుండా చెప్తాం, కానీ ఇంగ్లీష్‌లో 'am' అవసరం." }
+      - { wrong: "He tired.", right: "He is tired.", why: "విశేషణం ముందు is/am/are ఉండాలి." }
+
+  - id: en.a1.polite
+    cefr: A1
+    title: "Polite requests and respect"
+    title_native: "మర్యాదగా అడగడం"
+    summary: "Telugu shows respect with 'మీరు' and verb endings. English shows it with words: please, could you, thank you, excuse me."
+    summary_native: "తెలుగులో 'మీరు', 'చేయండి' లాంటి రూపాలతో గౌరవం చూపిస్తాం. ఇంగ్లీష్‌లో 'you' ఒక్కటే — గౌరవం కోసం please, could you, thank you వాడతాం."
+    examples:
+      - { target: "Could you please help me?", native: "దయచేసి మీరు నాకు సహాయం చేయగలరా?" }
+      - { target: "Excuse me, where is the bus stop?", native: "క్షమించండి, బస్ స్టాప్ ఎక్కడ ఉంది?" }
+      - { target: "Thank you very much.", native: "చాలా ధన్యవాదాలు." }
+    common_errors:
+      - { wrong: "Give me water.", right: "Could I have some water, please?", why: "ఆజ్ఞలా అనిపిస్తుంది; please / could వాడితే మర్యాదగా ఉంటుంది." }
+
+  - id: en.a1.svo
+    cefr: A1
+    title: "Word order: Subject – Verb – Object"
+    title_native: "పద క్రమం: కర్త – క్రియ – కర్మ"
+    summary: "Telugu puts the verb at the end (SOV). English puts the verb right after the subject (SVO)."
+    summary_native: "తెలుగులో క్రియ చివర వస్తుంది: 'నేను అన్నం తింటాను'. ఇంగ్లీష్‌లో క్రియ కర్త తర్వాతే: 'I eat rice'."
+    examples:
+      - { target: "I eat rice.", native: "నేను అన్నం తింటాను." }
+      - { target: "Ravi reads the newspaper.", native: "రవి వార్తాపత్రిక చదువుతాడు." }
+      - { target: "We play cricket on Sundays.", native: "మేము ఆదివారాలు క్రికెట్ ఆడతాము." }
+    common_errors:
+      - { wrong: "I rice eat.", right: "I eat rice.", why: "క్రియ (eat) కర్త (I) తర్వాత వెంటనే రావాలి." }
+
+  - id: en.a1.articles
+    cefr: A1
+    title: "Articles: a, an, the"
+    title_native: "a, an, the వాడకం"
+    summary: "Telugu has no articles. English uses 'a' before consonant sounds, 'an' before vowel sounds, and 'the' for something specific."
+    summary_native: "తెలుగులో ఇలాంటి పదాలు లేవు. ఒకటి అని చెప్పడానికి a (హల్లు శబ్దం ముందు), an (అచ్చు శబ్దం ముందు) వాడతాం. ప్రత్యేకంగా తెలిసిన దాని కోసం the వాడతాం."
+    examples:
+      - { target: "She is a doctor.", native: "ఆమె డాక్టర్." }
+      - { target: "I ate an apple.", native: "నేను ఒక ఆపిల్ తిన్నాను." }
+      - { target: "The bus is late.", native: "ఆ బస్సు ఆలస్యంగా వస్తోంది." }
+    common_errors:
+      - { wrong: "She is doctor.", right: "She is a doctor.", why: "ఒక వృత్తిని చెప్పేటప్పుడు 'a' అవసరం." }
+      - { wrong: "a apple", right: "an apple", why: "'apple' అచ్చు శబ్దంతో మొదలవుతుంది, కాబట్టి 'an'." }
+    lints:
+      - pattern: "\\ba (?=[aeiou]\\w)"
+        message: "Use 'an' before a vowel sound."
+        exceptions: ["a uni", "a use", "a usu", "a one", "a euro", "a ewe", "a ufo"]
+      - pattern: "\\ban (?=[bcdfgjklmnpqrstvwxyz]\\w)"
+        message: "Use 'a' before a consonant sound."
+        exceptions: ["an hour", "an honest", "an honour", "an honor", "an heir", "an mba", "an mla", "an sms", "an fm", "an x"]
+
+  - id: en.a1.pronouns
+    cefr: A1
+    title: "Pronouns: he, she, it, they"
+    title_native: "సర్వనామాలు: he, she, it, they"
+    summary: "Use 'he' for a male, 'she' for a female, 'it' for things and animals, 'they' for many. English has one 'you' for both నువ్వు and మీరు."
+    summary_native: "అతను = he, ఆమె = she, అది = it, వాళ్ళు = they. నువ్వు, మీరు రెండింటికీ ఇంగ్లీష్‌లో 'you' ఒక్కటే."
+    examples:
+      - { target: "My sister is a nurse. She works at night.", native: "మా అక్క నర్స్. ఆమె రాత్రి పని చేస్తుంది." }
+      - { target: "This is my dog. It is very friendly.", native: "ఇది నా కుక్క. అది చాలా స్నేహంగా ఉంటుంది." }
+      - { target: "My parents live in Guntur. They are farmers.", native: "మా అమ్మానాన్నలు గుంటూరులో ఉంటారు. వాళ్ళు రైతులు." }
+    common_errors:
+      - { wrong: "My mother, he is a teacher.", right: "My mother is a teacher.", why: "స్త్రీకి 'she' వాడాలి; కర్తను మళ్ళీ చెప్పాల్సిన అవసరం లేదు." }
+
+  - id: en.a1.plurals
+    cefr: A1
+    title: "Plural nouns"
+    title_native: "బహువచనం"
+    summary: "Most nouns add -s or -es for more than one: book → books, bus → buses. Some are irregular: child → children, man → men."
+    summary_native: "తెలుగులో 'పుస్తకం → పుస్తకాలు' లాగా, ఇంగ్లీష్‌లో -s / -es చేరుస్తాం: book → books. కొన్ని ప్రత్యేకం: child → children."
+    examples:
+      - { target: "I have two books.", native: "నా దగ్గర రెండు పుస్తకాలు ఉన్నాయి." }
+      - { target: "The children are playing.", native: "పిల్లలు ఆడుకుంటున్నారు." }
+      - { target: "Three buses came.", native: "మూడు బస్సులు వచ్చాయి." }
+    common_errors:
+      - { wrong: "two book", right: "two books", why: "ఒకటి కంటే ఎక్కువ ఉంటే -s చేర్చాలి." }
+
+  - id: en.a1.present_simple
+    cefr: A1
+    title: "Present simple and he/she/it + -s"
+    title_native: "సాధారణ వర్తమానం — he/she/it తో -s"
+    summary: "Use present simple for habits and facts. With he/she/it, add -s/-es to the verb: he goes, she watches."
+    summary_native: "అలవాట్లు, నిజాలు చెప్పడానికి వాడతాం. తెలుగులో 'వెళ్తాడు', 'వెళ్తుంది' లాగా, ఇంగ్లీష్‌లో he/she/it తో క్రియకు -s చేర్చాలి: he goes."
+    examples:
+      - { target: "He goes to school by bus.", native: "అతను బస్సులో బడికి వెళ్తాడు." }
+      - { target: "She watches TV at night.", native: "ఆమె రాత్రి టీవీ చూస్తుంది." }
+      - { target: "I drink tea every morning.", native: "నేను ప్రతి ఉదయం టీ తాగుతాను." }
+    common_errors:
+      - { wrong: "He go to school.", right: "He goes to school.", why: "he/she/it తో క్రియకు -s / -es చేర్చాలి." }
+    lints:
+      - pattern: "(?<!does )(?<!did )(?<!doesn't )(?<!didn't )(?<!can )(?<!can't )(?<!will )(?<!won't )(?<!should )(?<!shouldn't )(?<!must )(?<!could )(?<!would )(?<!let )(?<!make )(?<!may )(?<!might )\\b(he|she|it) (have|go|do|don't|watch|want|like|eat|drink|live|work)\\b"
+        message: "With he/she/it in the present simple, add -s/-es (or use does/doesn't)."
+        exceptions: []
+
+  - id: en.a1.questions
+    cefr: A1
+    title: "Making questions"
+    title_native: "ప్రశ్నలు అడగడం"
+    summary: "Telugu adds -ఆ to make a question. English changes word order or adds do/does: Are you…? Do you…? Where are you going?"
+    summary_native: "తెలుగులో 'వస్తావా?' లాగా చివర 'ఆ' చేరుస్తాం. ఇంగ్లీష్‌లో క్రమం మారుతుంది: 'You are' → 'Are you?'. ఇతర క్రియలకు do / does ముందు పెడతాం."
+    examples:
+      - { target: "Do you like tea?", native: "నీకు టీ ఇష్టమా?" }
+      - { target: "Where are you going?", native: "నువ్వు ఎక్కడికి వెళ్తున్నావు?" }
+      - { target: "Does she speak English?", native: "ఆమె ఇంగ్లీష్ మాట్లాడుతుందా?" }
+    common_errors:
+      - { wrong: "Where you are going?", right: "Where are you going?", why: "ప్రశ్నలో 'are' కర్త ముందుకు వస్తుంది." }
+      - { wrong: "You like tea?", right: "Do you like tea?", why: "సాధారణ క్రియతో ప్రశ్నకు 'Do' ముందు పెట్టాలి." }
+
+  - id: en.a2.prepositions
+    cefr: A2
+    title: "Prepositions of place: in, on, at"
+    title_native: "స్థల సూచకాలు: in, on, at"
+    summary: "Telugu uses endings after the noun (-లో, మీద, దగ్గర). English uses words before the noun: in (inside), on (surface), at (a point/place)."
+    summary_native: "తెలుగులో పదం తర్వాత వస్తాయి: 'ఇంట్లో', 'బల్ల మీద'. ఇంగ్లీష్‌లో ముందు వస్తాయి: in the house, on the table, at the bus stop."
+    examples:
+      - { target: "The book is on the table.", native: "పుస్తకం బల్ల మీద ఉంది." }
+      - { target: "I live in Hyderabad.", native: "నేను హైదరాబాద్‌లో ఉంటాను." }
+      - { target: "I am at the bus stop.", native: "నేను బస్ స్టాప్ దగ్గర ఉన్నాను." }
+    common_errors:
+      - { wrong: "I am in the bus stop.", right: "I am at the bus stop.", why: "ఒక ప్రదేశం/పాయింట్ కోసం 'at' వాడాలి." }
+      - { wrong: "Hyderabad in I live.", right: "I live in Hyderabad.", why: "'in' నామవాచకం ముందు వస్తుంది, తర్వాత కాదు." }
+
+  - id: en.a2.present_continuous
+    cefr: A2
+    title: "Present continuous (am/is/are + -ing)"
+    title_native: "వర్తమాన కాలం — జరుగుతున్నది"
+    summary: "Use am/is/are + verb-ing for actions happening now. Verbs of knowing/liking (know, like, want) usually do not take -ing."
+    summary_native: "ఇప్పుడు జరుగుతున్న పనికి: 'చదువుతున్నాను' = I am reading. know, like, want లాంటి క్రియలకు సాధారణంగా -ing వాడం."
+    examples:
+      - { target: "I am reading a book.", native: "నేను పుస్తకం చదువుతున్నాను." }
+      - { target: "It is raining now.", native: "ఇప్పుడు వర్షం పడుతోంది." }
+      - { target: "They are playing outside.", native: "వాళ్ళు బయట ఆడుకుంటున్నారు." }
+    common_errors:
+      - { wrong: "I am knowing the answer.", right: "I know the answer.", why: "'know' తో -ing వాడం." }
+      - { wrong: "She reading now.", right: "She is reading now.", why: "-ing ముందు is/am/are తప్పనిసరి." }
+    lints:
+      - pattern: "\\b(am|is|are) (knowing|liking|wanting|understanding|believing|owning)\\b"
+        message: "Stative verbs (know, like, want, understand) are not normally used with -ing."
+        exceptions: []
+
+  - id: en.a2.past_simple
+    cefr: A2
+    title: "Past simple"
+    title_native: "భూతకాలం"
+    summary: "Regular verbs add -ed (walk → walked). Many common verbs are irregular (go → went, eat → ate). After 'did/didn't', use the base verb."
+    summary_native: "జరిగిపోయిన పనికి: walk → walked. కొన్ని ప్రత్యేకం: go → went, eat → ate. 'didn't' తర్వాత క్రియ మూల రూపమే: I didn't go."
+    examples:
+      - { target: "Yesterday I went to the market.", native: "నిన్న నేను మార్కెట్‌కి వెళ్ళాను." }
+      - { target: "We watched a film last night.", native: "మేము నిన్న రాత్రి ఒక సినిమా చూశాము." }
+      - { target: "She didn't eat breakfast.", native: "ఆమె అల్పాహారం తినలేదు." }
+    common_errors:
+      - { wrong: "Yesterday I go to the market.", right: "Yesterday I went to the market.", why: "గతంలో జరిగితే భూతకాల రూపం (went) వాడాలి." }
+      - { wrong: "I didn't went.", right: "I didn't go.", why: "'didn't' తర్వాత క్రియ మూల రూపం." }
+    lints:
+      - pattern: "\\bdid(?:n't| not) (went|ate|saw|came|gone|took|gave|wrote|bought|told|made|said)\\b"
+        message: "After did/didn't use the base verb (go, eat, see…)."
+        exceptions: []
+      - pattern: "\\b(goed|eated|buyed|comed|taked|writed|speaked|teached|thinked)\\b"
+        message: "Irregular verb: use the correct past form."
+        exceptions: []
+
+  - id: en.a2.future
+    cefr: A2
+    title: "Future: will and going to"
+    title_native: "భవిష్యత్తు: will / going to"
+    summary: "Use 'will' for promises and quick decisions, 'be going to' for plans you already made."
+    summary_native: "వెంటనే తీసుకున్న నిర్ణయం / వాగ్దానం: will. ముందే అనుకున్న ప్లాన్: going to."
+    examples:
+      - { target: "I will call you tomorrow.", native: "నేను రేపు నీకు ఫోన్ చేస్తాను." }
+      - { target: "We are going to visit our grandmother.", native: "మేము మా అమ్మమ్మని చూడటానికి వెళ్తున్నాము." }
+      - { target: "It will rain tonight.", native: "ఈ రాత్రి వర్షం పడుతుంది." }
+    common_errors:
+      - { wrong: "I will going.", right: "I will go. / I am going to go.", why: "will తర్వాత క్రియ మూల రూపం." }
+    lints:
+      - pattern: "\\bwill (going|goes|went|coming|comes)\\b"
+        message: "After 'will' use the base verb."
+        exceptions: []
+
+  - id: en.a2.countable
+    cefr: A2
+    title: "Countable and uncountable nouns (many / much)"
+    title_native: "లెక్కపెట్టగలిగేవి / లెక్కపెట్టలేనివి"
+    summary: "Use 'many' with things you can count (many apples) and 'much' with things you cannot (much water, much money). Words like information and advice have no plural."
+    summary_native: "ఎన్ని = many (లెక్కపెట్టగలిగేవి), ఎంత = much (నీళ్ళు, డబ్బు). information, advice కి -s చేర్చకూడదు."
+    examples:
+      - { target: "How many apples do you want?", native: "నీకు ఎన్ని ఆపిల్స్ కావాలి?" }
+      - { target: "How much water do you drink?", native: "నువ్వు ఎంత నీళ్ళు తాగుతావు?" }
+      - { target: "Thank you for the information.", native: "సమాచారానికి ధన్యవాదాలు." }
+    common_errors:
+      - { wrong: "many water", right: "much water", why: "నీళ్ళు లెక్కపెట్టలేం — 'much' వాడాలి." }
+      - { wrong: "informations", right: "information", why: "information కి బహువచనం లేదు." }
+    lints:
+      - pattern: "\\bmany (water|money|information|advice|furniture|rice|milk|luggage|homework)\\b"
+        message: "Use 'much' with uncountable nouns."
+        exceptions: []
+      - pattern: "\\b(informations|furnitures|advices|luggages|homeworks|equipments)\\b"
+        message: "This noun is uncountable and has no plural."
+        exceptions: []
+
+  - id: en.b1.present_perfect
+    cefr: B1
+    title: "Present perfect (have/has + past participle)"
+    title_native: "పూర్ణ వర్తమానం"
+    summary: "Use present perfect for experiences and results that matter now. Do not use it with a finished time like 'yesterday' or 'in 2019' — use past simple there."
+    summary_native: "అనుభవాలు, ఇప్పటికి ఫలితం ఉన్న పనులకు: I have finished. 'yesterday', 'last year' లాంటి గడచిన సమయంతో వాడకూడదు."
+    examples:
+      - { target: "I have finished my work.", native: "నేను నా పని పూర్తి చేశాను." }
+      - { target: "She has visited Delhi twice.", native: "ఆమె రెండుసార్లు ఢిల్లీ వెళ్ళింది." }
+      - { target: "I have lived here since 2015.", native: "నేను 2015 నుండి ఇక్కడ ఉంటున్నాను." }
+    common_errors:
+      - { wrong: "I have seen him yesterday.", right: "I saw him yesterday.", why: "'yesterday' తో past simple వాడాలి." }
+      - { wrong: "I am living here since 2015.", right: "I have lived here since 2015.", why: "'since' తో present perfect వాడాలి." }
+    lints:
+      - pattern: "\\b(have|has) \\w+ (yesterday|last (week|year|month|night))\\b"
+        message: "Do not use the present perfect with a finished past time."
+        exceptions: []
+
+  - id: en.b1.modals
+    cefr: B1
+    title: "Modal verbs: can, should, must"
+    title_native: "సహాయక క్రియలు: can, should, must"
+    summary: "Modals are followed by the base verb with no 'to': can swim, should rest, must go. Do not combine 'can' with 'able to'."
+    summary_native: "can (చేయగలను), should (చేయాలి – సలహా), must (తప్పకుండా చేయాలి). వీటి తర్వాత 'to' రాదు. 'can able to' తప్పు."
+    examples:
+      - { target: "I can swim.", native: "నేను ఈదగలను." }
+      - { target: "You should rest.", native: "నువ్వు విశ్రాంతి తీసుకోవాలి." }
+      - { target: "We must wear helmets.", native: "మనం తప్పకుండా హెల్మెట్లు పెట్టుకోవాలి." }
+    common_errors:
+      - { wrong: "I can able to come.", right: "I can come. / I am able to come.", why: "can, able to రెండూ ఒకే అర్థం — ఒక్కటే వాడాలి." }
+      - { wrong: "You must to go.", right: "You must go.", why: "must తర్వాత 'to' రాదు." }
+    lints:
+      - pattern: "\\bcan able to\\b"
+        message: "Use either 'can' or 'be able to', not both."
+        exceptions: []
+      - pattern: "\\b(must|should|can|could) to\\b"
+        message: "Modal verbs are followed by the base verb without 'to'."
+        exceptions: []
+
+  - id: en.b1.conditionals
+    cefr: B1
+    title: "First conditional (If + present, will + verb)"
+    title_native: "షరతు వాక్యాలు"
+    summary: "For real future possibilities: If + present simple, will + base verb. Do not put 'will' in the if-clause."
+    summary_native: "'వర్షం పడితే, ఇంట్లో ఉంటాను' = If it rains, I will stay at home. 'If' భాగంలో will రాదు."
+    examples:
+      - { target: "If it rains, I will stay at home.", native: "వర్షం పడితే, నేను ఇంట్లోనే ఉంటాను." }
+      - { target: "If you study, you will pass.", native: "నువ్వు చదివితే, పాస్ అవుతావు." }
+      - { target: "I will help you if I have time.", native: "నాకు సమయం ఉంటే నీకు సహాయం చేస్తాను." }
+    common_errors:
+      - { wrong: "If it will rain, I will stay.", right: "If it rains, I will stay.", why: "'If' తర్వాత present simple వాడాలి." }
+
+  - id: en.b1.comparatives
+    cefr: B1
+    title: "Comparatives and superlatives"
+    title_native: "పోలికలు"
+    summary: "Short adjectives add -er/-est (bigger, biggest). Long ones use more/most (more beautiful). Never use both."
+    summary_native: "చిన్న విశేషణాలు: big → bigger → biggest. పెద్దవి: more beautiful. 'more better' తప్పు."
+    examples:
+      - { target: "This road is longer than that one.", native: "ఈ దారి ఆ దారి కంటే పొడవు." }
+      - { target: "She is the tallest girl in the class.", native: "తరగతిలో ఆమె అందరికంటే పొడవైన అమ్మాయి." }
+      - { target: "Hyderabad is more crowded than my village.", native: "మా ఊరి కంటే హైదరాబాద్‌లో రద్దీ ఎక్కువ." }
+    common_errors:
+      - { wrong: "more better", right: "better", why: "better ఇప్పటికే పోలిక — 'more' అవసరం లేదు." }
+    lints:
+      - pattern: "\\bmore (better|worse|bigger|smaller|taller|faster|easier|cheaper)\\b"
+        message: "Double comparative: drop 'more'."
+        exceptions: []
+
+  - id: en.b2.passive
+    cefr: B2
+    title: "The passive voice"
+    title_native: "కర్మణి వాక్యం"
+    summary: "Use be + past participle when the action matters more than who did it: The bridge was built in 1990. Telugu usually prefers the active form."
+    summary_native: "ఎవరు చేశారో కంటే ఏం జరిగిందో ముఖ్యమైతే: be + past participle. తెలుగులో ఎక్కువగా కర్తరి వాక్యమే వాడతాం."
+    examples:
+      - { target: "The letter was written by Ravi.", native: "ఆ ఉత్తరాన్ని రవి రాశాడు." }
+      - { target: "Rice is grown in the delta.", native: "డెల్టాలో వరి పండిస్తారు." }
+      - { target: "The results will be announced tomorrow.", native: "ఫలితాలు రేపు ప్రకటిస్తారు." }
+    common_errors:
+      - { wrong: "The bridge built in 1990.", right: "The bridge was built in 1990.", why: "passive లో be క్రియ (was) తప్పనిసరి." }
+
+  - id: en.b2.reported_speech
+    cefr: B2
+    title: "Reported speech"
+    title_native: "పరోక్ష కథనం"
+    summary: "When reporting past speech, tenses usually move back: 'I am tired' → She said (that) she was tired."
+    summary_native: "తెలుగులో 'అలసిపోయానని చెప్పింది' అంటాం. ఇంగ్లీష్‌లో కాలం వెనక్కి జరుగుతుంది: am → was."
+    examples:
+      - { target: "She said that she was tired.", native: "తను అలసిపోయానని ఆమె చెప్పింది." }
+      - { target: "He told me he would come.", native: "తను వస్తానని అతను నాకు చెప్పాడు." }
+      - { target: "They asked where I lived.", native: "నేను ఎక్కడ ఉంటానని వాళ్ళు అడిగారు." }
+    common_errors:
+      - { wrong: "He told that he is busy.", right: "He said that he was busy. / He told me that he was busy.", why: "'told' తర్వాత ఎవరికి చెప్పారో (me) ఉండాలి." }
+
+global_lints:
+  - pattern: "\\bi (am|have|was|will|can|think|go|like|want)\\b"
+    message: "The pronoun 'I' is always a capital letter."
+    exceptions: []
+    case_sensitive: true
