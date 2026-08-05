@@ -1,0 +1,41 @@
+# Vetted placement item bank. Kept static (human-reviewed) so the initial level estimate is reliable.
+# Each item: id, level, skill, prompt, prompt_native (instruction), options, answer.
+banks:
+  en:
+    - { id: en-a1-1, level: A1, skill: grammar, prompt: "I ___ a student.", options: [am, is, are, be], answer: am }
+    - { id: en-a1-2, level: A1, skill: grammar, prompt: "She ___ two brothers.", options: [have, has, having, is], answer: has }
+    - { id: en-a1-3, level: A1, skill: vocabulary, prompt: "What does 'water' mean?", options: [నీళ్ళు, పాలు, అన్నం, పండు], answer: నీళ్ళు }
+    - { id: en-a1-4, level: A1, skill: grammar, prompt: "This is ___ apple.", options: [a, an, the, "(nothing)"], answer: an }
+    - { id: en-a1-5, level: A1, skill: grammar, prompt: "Choose the correct sentence.", options: ["I rice eat.", "I eat rice.", "Rice I eat.", "Eat I rice."], answer: "I eat rice." }
+    - { id: en-a2-1, level: A2, skill: grammar, prompt: "Yesterday we ___ to the market.", options: [go, goes, went, going], answer: went }
+    - { id: en-a2-2, level: A2, skill: grammar, prompt: "The book is ___ the table.", options: ["in", "on", "at", "to"], answer: "on" }
+    - { id: en-a2-3, level: A2, skill: grammar, prompt: "How ___ water do you drink?", options: [many, much, more, lot], answer: much }
+    - { id: en-a2-4, level: A2, skill: grammar, prompt: "Look! It ___.", options: [rains, is raining, rained, rain], answer: is raining }
+    - { id: en-a2-5, level: A2, skill: reading, prompt: "'The shop opens at nine.' When can you buy things?", options: ["Before nine", "From nine", "Only at night", "Never"], answer: "From nine" }
+    - { id: en-b1-1, level: B1, skill: grammar, prompt: "I have lived here ___ 2015.", options: [for, since, from, by], answer: since }
+    - { id: en-b1-2, level: B1, skill: grammar, prompt: "If it rains tomorrow, we ___ at home.", options: [stay, will stay, stayed, would stayed], answer: will stay }
+    - { id: en-b1-3, level: B1, skill: grammar, prompt: "You look tired. You ___ rest.", options: [should, can able to, must to, would to], answer: should }
+    - { id: en-b1-4, level: B1, skill: grammar, prompt: "I ___ that film already.", options: [saw, have seen, see, had see], answer: have seen }
+    - { id: en-b1-5, level: B1, skill: vocabulary, prompt: "What does 'reluctant' mean?", options: [అయిష్టంగా, సంతోషంగా, వేగంగా, ధైర్యంగా], answer: అయిష్టంగా }
+    - { id: en-b2-1, level: B2, skill: grammar, prompt: "The bridge ___ in 1990.", options: [built, was built, has build, is building], answer: was built }
+    - { id: en-b2-2, level: B2, skill: grammar, prompt: "She said she ___ tired.", options: [is, was, were, be], answer: was }
+    - { id: en-b2-3, level: B2, skill: grammar, prompt: "I wish I ___ more time.", options: [have, had, will have, having], answer: had }
+    - { id: en-b2-4, level: B2, skill: grammar, prompt: "Despite ___ hard, he failed.", options: [study, studying, studied, to study], answer: studying }
+    - { id: en-b2-5, level: B2, skill: vocabulary, prompt: "Which word is closest to 'enormous'?", options: [huge, tiny, quick, quiet], answer: huge }
+    - { id: en-c1-1, level: C1, skill: grammar, prompt: "Hardly ___ arrived when it started raining.", options: [I had, had I, I have, have I], answer: had I }
+    - { id: en-c1-2, level: C1, skill: grammar, prompt: "Had I known, I ___ earlier.", options: [would come, would have come, will come, came], answer: would have come }
+    - { id: en-c1-3, level: C1, skill: vocabulary, prompt: "'Take it with a pinch of salt' means…", options: [doubt it a little, add flavour, agree fully, forget it], answer: doubt it a little }
+    - { id: en-c1-4, level: C1, skill: grammar, prompt: "The report, ___ was published yesterday, is controversial.", options: [that, which, what, who], answer: which }
+    - { id: en-c1-5, level: C1, skill: grammar, prompt: "She is used to ___ early.", options: [wake, waking, woke, be wake], answer: waking }
+  te:
+    - { id: te-a1-1, level: A1, skill: vocabulary, prompt: "What does 'అమ్మ' (amma) mean?", options: [mother, father, sister, friend], answer: mother }
+    - { id: te-a1-2, level: A1, skill: vocabulary, prompt: "How do you say 'hello' respectfully?", options: [నమస్కారం, ధన్యవాదాలు, క్షమించండి, దయచేసి], answer: నమస్కారం }
+    - { id: te-a1-3, level: A1, skill: grammar, prompt: "Which is correct Telugu word order for 'I eat rice'?", options: ["నేను అన్నం తింటాను", "నేను తింటాను అన్నం", "తింటాను నేను అన్నం", "అన్నం తింటాను నేను కాదు"], answer: "నేను అన్నం తింటాను" }
+    - { id: te-a1-4, level: A1, skill: reading, prompt: "Which letter is 'kā'?", options: [కా, కి, కు, క], answer: కా }
+    - { id: te-a2-1, level: A2, skill: grammar, prompt: "Complete: నేను బడికి ___ (I go to school).", options: [వెళ్తాను, వెళ్తాడు, వెళ్తుంది, వెళ్తారు], answer: వెళ్తాను }
+    - { id: te-a2-2, level: A2, skill: grammar, prompt: "Make it a question: మీరు వస్తారు → ?", options: ["మీరు వస్తారా?", "మీరు వస్తారు?", "మీరు వచ్చారు", "వస్తారు మీరు"], answer: "మీరు వస్తారా?" }
+    - { id: te-a2-3, level: A2, skill: grammar, prompt: "'This is not a book' =", options: [ఇది పుస్తకం కాదు, ఇది పుస్తకం లేదు, ఇది పుస్తకం ఉంది, ఇది పుస్తకమా], answer: ఇది పుస్తకం కాదు }
+    - { id: te-a2-4, level: A2, skill: vocabulary, prompt: "'నిన్న' (ninna) means…", options: [yesterday, tomorrow, today, now], answer: yesterday }
+    - { id: te-b1-1, level: B1, skill: grammar, prompt: "'If it rains, I will stay at home' =", options: [వర్షం పడితే నేను ఇంట్లోనే ఉంటాను, వర్షం పడింది నేను ఇంట్లో ఉన్నాను, వర్షం పడుతోంది, నేను ఇంట్లో లేను], answer: వర్షం పడితే నేను ఇంట్లోనే ఉంటాను }
+    - { id: te-b1-2, level: B1, skill: vocabulary, prompt: "'ఉద్యోగం' (udyōgaṁ) means…", options: [job, house, river, journey], answer: job }
+    - { id: te-b1-3, level: B1, skill: grammar, prompt: "'I have to go' =", options: [నేను వెళ్ళాలి, నేను వెళ్ళాను, నేను వెళ్తున్నాను, నేను వెళ్ళను], answer: నేను వెళ్ళాలి }

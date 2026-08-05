@@ -1,0 +1,19 @@
+badges:
+  - { id: first_steps, name: "First Steps", name_te: "తొలి అడుగులు", description: "Complete your first activity", icon: footprints, tier: bronze }
+  - { id: streak_3, name: "On Fire", name_te: "జోరు మీద", description: "Keep a 3-day streak", icon: flame, tier: bronze }
+  - { id: streak_7, name: "Week Warrior", name_te: "వారం వీరుడు", description: "Keep a 7-day streak", icon: flame, tier: silver }
+  - { id: streak_30, name: "Unstoppable", name_te: "ఆపలేనివారు", description: "Keep a 30-day streak", icon: flame, tier: gold }
+  - { id: words_25, name: "Word Collector", name_te: "పదాల సేకరణ", description: "Learn 25 words", icon: library, tier: bronze }
+  - { id: words_100, name: "Vocabulary Builder", name_te: "పద నిర్మాత", description: "Learn 100 words", icon: library, tier: silver }
+  - { id: perfect_score, name: "Perfectionist", name_te: "పరిపూర్ణత", description: "Score 100% on an activity", icon: target, tier: bronze }
+  - { id: milestone_1, name: "Milestone Reached", name_te: "మైలురాయి", description: "Complete your first milestone", icon: flag, tier: bronze }
+  - { id: milestone_5, name: "Explorer", name_te: "అన్వేషకుడు", description: "Complete 5 milestones", icon: map, tier: silver }
+  - { id: daily_goal, name: "Goal Getter", name_te: "లక్ష్య సాధకుడు", description: "Hit your daily XP goal", icon: trophy, tier: bronze }
+  - { id: game_player, name: "Game On", name_te: "ఆట మొదలు", description: "Play the daily word game", icon: gamepad, tier: bronze }
+  - { id: community_voice, name: "Community Voice", name_te: "సమాజ గొంతు", description: "Post 10 messages in the community", icon: messages, tier: silver }
+  - { id: xp_1000, name: "Rising Star", name_te: "ఉదయిస్తున్న తార", description: "Earn 1,000 XP", icon: star, tier: gold }
+channels:
+  - { id: general, name: "General", description: "Say hello and share your progress", lang_pair: null, emoji: "👋" }
+  - { id: te-en-help, name: "English Help", description: "Questions about English — ask in Telugu or English. Mention @tutor for AI help.", lang_pair: te-en, emoji: "🇬🇧" }
+  - { id: en-te-help, name: "Telugu Help", description: "Questions about Telugu. Mention @tutor for AI help.", lang_pair: en-te, emoji: "🪷" }
+  - { id: practice, name: "Speaking & Writing Practice", description: "Post sentences for friendly feedback", lang_pair: null, emoji: "✍️" }
