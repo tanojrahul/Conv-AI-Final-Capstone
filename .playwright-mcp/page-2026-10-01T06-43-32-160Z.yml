@@ -1,0 +1,9 @@
+- generic [ref=e81]:
+  - banner [ref=e82]:
+    - progressbar [ref=e84]
+  - main [ref=e85]:
+    - generic [ref=e87]:
+      - heading "స్వాగతం, Ravi Kumar!" [level=1] [ref=e94]
+      - paragraph [ref=e95]: మీ వ్యక్తిగత గురువును సిద్ధం చేద్దాం. సుమారు 2 నిమిషాలు పడుతుంది.
+  - contentinfo [ref=e96]:
+    - button "కొనసాగించండి" [ref=e98]

@@ -1,0 +1,11 @@
+- generic [ref=e81]:
+  - banner [ref=e82]:
+    - button "వెనక్కి" [ref=e101]
+    - progressbar [ref=e84]
+  - main [ref=e85]:
+    - generic [ref=e151]:
+      - heading "చిన్న స్థాయి పరీక్ష" [level=1] [ref=e156]
+      - paragraph [ref=e157]: సుమారు 6–12 ప్రశ్నలు. మీకు తగ్గట్టు మారుతుంది — ఒత్తిడి వద్దు!
+      - generic [ref=e158]:
+        - button "పరీక్ష మొదలుపెట్టండి" [ref=e159]
+        - button "దాటవేయండి — నేను ఎంచుకున్న స్థాయి నుంచి మొదలుపెట్టండి" [ref=e160]

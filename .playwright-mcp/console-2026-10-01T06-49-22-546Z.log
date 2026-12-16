@@ -1,0 +1,15 @@
+[      37ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:15804
+[   59777ms] [LOG] [vite] server connection lost. Polling for restart... @ http://127.0.0.1:5173/@vite/client:1030
+[   59778ms] [ERROR] Failed to load resource: net::ERR_SOCKET_NOT_CONNECTED @ http://127.0.0.1:5173/src/components/ui.tsx?t=1790837422223:0
+[   59778ms] [ERROR] Failed to load resource: net::ERR_SOCKET_NOT_CONNECTED @ http://127.0.0.1:5173/src/components/AppShell.tsx?t=1790837422235:0
+[   59778ms] [ERROR] Failed to load resource: net::ERR_SOCKET_NOT_CONNECTED @ http://127.0.0.1:5173/src/store/auth.ts?t=1790837422196:0
+[   59780ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/icon.svg:0
+[   61009ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=2f15e716:15804
+[  413471ms] [WARNING] WebSocket connection to 'ws://127.0.0.1:5173/api/v1/community/ws/general?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI1ZmYwMmJjYS1lODMyLTRkMTctOTc0Zi1kOTVjNWE3MDNjNmYiLCJpYXQiOjE3OTA4MzcwMTEsImV4cCI6MTc5MTQ0MTgxMX0.utDqodV7AATVZyQID3FhCSG9UB_oSfmIWR6gLzsqX1A' failed: WebSocket is closed before the connection is established. @ http://127.0.0.1:5173/src/pages/CommunityPage.tsx:50
+[ 1797112ms] [LOG] [vite] server connection lost. Polling for restart... @ http://127.0.0.1:5173/@vite/client:1030
+[ 1869718ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=2f15e716:15804
+[ 1869799ms] [ERROR] Failed to load resource: the server responded with a status of 502 (Bad Gateway) @ http://127.0.0.1:5173/api/v1/me/stats:0
+[ 1870075ms] [ERROR] Failed to load resource: the server responded with a status of 502 (Bad Gateway) @ http://127.0.0.1:5173/api/v1/me/consents:0
+[ 1870802ms] [ERROR] Failed to load resource: the server responded with a status of 502 (Bad Gateway) @ http://127.0.0.1:5173/api/v1/me/stats:0
+[ 1871077ms] [ERROR] Failed to load resource: the server responded with a status of 502 (Bad Gateway) @ http://127.0.0.1:5173/api/v1/me/consents:0
+[ 2148024ms] [LOG] [vite] server connection lost. Polling for restart... @ http://127.0.0.1:5173/@vite/client:1030

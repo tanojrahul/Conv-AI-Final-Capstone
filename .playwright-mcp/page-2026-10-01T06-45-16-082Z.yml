@@ -1,0 +1,17 @@
+- generic [ref=e81]:
+  - banner [ref=e82]:
+    - progressbar [ref=e84]
+  - main [ref=e85]:
+    - generic [ref=e163]:
+      - generic [ref=e164]:
+        - generic [ref=e165]: 1వ ప్రశ్న
+        - generic [ref=e166]: A1
+      - heading "Choose the correct sentence." [level=2] [ref=e167]
+      - generic [ref=e168]:
+        - button "I rice eat." [ref=e169]
+        - button "I eat rice." [ref=e170]
+        - button "Rice I eat." [ref=e171]
+        - button "Eat I rice." [ref=e172]
+  - contentinfo [ref=e173]:
+    - generic [ref=e174]:
+      - button "చెక్ చేయండి" [disabled]

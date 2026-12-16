@@ -1,0 +1,21 @@
+- generic [ref=f3e3]:
+  - banner [ref=f3e4]:
+    - generic [ref=f3e5]:
+      - button "బయటకు" [ref=f3e6]
+      - progressbar [ref=f3e10]
+      - generic [ref=f3e13]: పాఠం
+  - main [ref=f3e17]:
+    - generic [ref=f3e19]:
+      - heading "అద్భుతం!" [level=1] [ref=f3e28]
+      - generic [ref=f3e29]:
+        - generic [ref=f3e30]:
+          - paragraph [ref=f3e31]: సంపాదించిన XP
+          - paragraph [ref=f3e32]: "+10"
+        - generic [ref=f3e35]:
+          - paragraph [ref=f3e36]: రోజుల వరుస
+          - paragraph [ref=f3e37]: "1"
+      - generic [ref=f3e46]:
+        - paragraph [ref=f3e47]: కొత్త బ్యాడ్జ్!
+        - paragraph [ref=f3e48]: తొలి అడుగులు
+        - paragraph [ref=f3e49]: Complete your first activity
+      - button "కొనసాగించండి" [ref=f3e52]

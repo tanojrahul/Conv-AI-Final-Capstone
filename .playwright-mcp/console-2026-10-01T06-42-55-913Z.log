@@ -1,0 +1,128 @@
+[     321ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:15804
+[  177748ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:15804
+[  177816ms] [ERROR] %s must not return anything besides a function, which is used for clean-up.%s useEffect 
+
+It looks like you wrote useEffect(async () => ...) or returned a Promise. Instead, write the async function inside your effect and call it immediately:
+
+useEffect(() => {
+  async function fetchData() {
+    // You can await here
+    const response = await MyAPI.getData(someId);
+    // ...
+  }
+  fetchData();
+}, [someId]); // Or [] if effect doesn't need props or state
+
+Learn more about data fetching with Hooks: https://react.dev/link/hooks-data-fetching @ http://127.0.0.1:5173/@vite/client:298
+[  177819ms] [ERROR] %s must not return anything besides a function, which is used for clean-up.%s useEffect 
+
+It looks like you wrote useEffect(async () => ...) or returned a Promise. Instead, write the async function inside your effect and call it immediately:
+
+useEffect(() => {
+  async function fetchData() {
+    // You can await here
+    const response = await MyAPI.getData(someId);
+    // ...
+  }
+  fetchData();
+}, [someId]); // Or [] if effect doesn't need props or state
+
+Learn more about data fetching with Hooks: https://react.dev/link/hooks-data-fetching @ http://127.0.0.1:5173/@vite/client:298
+[  177820ms] [ERROR] Error handled by React Router default ErrorBoundary: TypeError: destroy is not a function
+    at Object.react_stack_bottom_frame (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:14182:5)
+    at runWithFiberInDEV (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:944:66)
+    at commitHookEffectListUnmount (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:6926:149)
+    at commitHookPassiveUnmountEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:6939:55)
+    at disconnectPassiveEffect (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8552:6)
+    at recursivelyTraverseDisconnectPassiveEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8544:65)
+    at disconnectPassiveEffect (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8559:14)
+    at recursivelyTraverseDisconnectPassiveEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8544:65)
+    at disconnectPassiveEffect (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8559:14)
+    at recursivelyTraverseDisconnectPassiveEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8544:65) @ http://127.0.0.1:5173/@vite/client:298
+[  177820ms] [ERROR] Error handled by React Router default ErrorBoundary: TypeError: destroy is not a function
+    at Object.react_stack_bottom_frame (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:14182:5)
+    at runWithFiberInDEV (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:944:66)
+    at commitHookEffectListUnmount (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:6926:149)
+    at commitHookPassiveUnmountEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:6939:55)
+    at disconnectPassiveEffect (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8552:6)
+    at recursivelyTraverseDisconnectPassiveEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8544:65)
+    at disconnectPassiveEffect (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8559:14)
+    at recursivelyTraverseDisconnectPassiveEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8544:65)
+    at disconnectPassiveEffect (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8559:14)
+    at recursivelyTraverseDisconnectPassiveEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8544:65) @ http://127.0.0.1:5173/@vite/client:298
+[  177821ms] [ERROR] %o
+
+%s
+
+%s
+ TypeError: destroy is not a function
+    at Object.react_stack_bottom_frame (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:14182:5)
+    at runWithFiberInDEV (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:944:66)
+    at commitHookEffectListUnmount (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:6926:149)
+    at commitHookPassiveUnmountEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:6939:55)
+    at disconnectPassiveEffect (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8552:6)
+    at recursivelyTraverseDisconnectPassiveEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8544:65)
+    at disconnectPassiveEffect (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8559:14)
+    at recursivelyTraverseDisconnectPassiveEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8544:65)
+    at disconnectPassiveEffect (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8559:14)
+    at recursivelyTraverseDisconnectPassiveEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8544:65) The above error occurred in the <AppShell> component. React will try to recreate this component tree from scratch using the error boundary you provided, RenderErrorBoundary. @ http://127.0.0.1:5173/@vite/client:298
+[  177821ms] [ERROR] React Router caught the following error during render TypeError: destroy is not a function
+    at Object.react_stack_bottom_frame (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:14182:5)
+    at runWithFiberInDEV (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:944:66)
+    at commitHookEffectListUnmount (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:6926:149)
+    at commitHookPassiveUnmountEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:6939:55)
+    at disconnectPassiveEffect (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8552:6)
+    at recursivelyTraverseDisconnectPassiveEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8544:65)
+    at disconnectPassiveEffect (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8559:14)
+    at recursivelyTraverseDisconnectPassiveEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8544:65)
+    at disconnectPassiveEffect (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8559:14)
+    at recursivelyTraverseDisconnectPassiveEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8544:65) @ http://127.0.0.1:5173/@vite/client:298
+[  177822ms] [ERROR] Error handled by React Router default ErrorBoundary: TypeError: destroy is not a function
+    at Object.react_stack_bottom_frame (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:14182:5)
+    at runWithFiberInDEV (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:944:66)
+    at commitHookEffectListUnmount (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:6926:149)
+    at commitHookPassiveUnmountEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:6939:55)
+    at commitPassiveUnmountEffectsInsideOfDeletedTree_begin (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8574:7)
+    at recursivelyTraversePassiveUnmountEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8493:6)
+    at commitPassiveUnmountOnFiber (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8524:14)
+    at recursivelyTraversePassiveUnmountEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8499:103)
+    at commitPassiveUnmountOnFiber (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8507:6)
+    at recursivelyTraversePassiveUnmountEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8499:103) @ http://127.0.0.1:5173/@vite/client:298
+[  177822ms] [ERROR] Error handled by React Router default ErrorBoundary: TypeError: destroy is not a function
+    at Object.react_stack_bottom_frame (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:14182:5)
+    at runWithFiberInDEV (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:944:66)
+    at commitHookEffectListUnmount (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:6926:149)
+    at commitHookPassiveUnmountEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:6939:55)
+    at commitPassiveUnmountEffectsInsideOfDeletedTree_begin (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8574:7)
+    at recursivelyTraversePassiveUnmountEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8493:6)
+    at commitPassiveUnmountOnFiber (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8524:14)
+    at recursivelyTraversePassiveUnmountEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8499:103)
+    at commitPassiveUnmountOnFiber (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8507:6)
+    at recursivelyTraversePassiveUnmountEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8499:103) @ http://127.0.0.1:5173/@vite/client:298
+[  177822ms] [ERROR] %o
+
+%s
+
+%s
+ TypeError: destroy is not a function
+    at Object.react_stack_bottom_frame (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:14182:5)
+    at runWithFiberInDEV (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:944:66)
+    at commitHookEffectListUnmount (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:6926:149)
+    at commitHookPassiveUnmountEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:6939:55)
+    at commitPassiveUnmountEffectsInsideOfDeletedTree_begin (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8574:7)
+    at recursivelyTraversePassiveUnmountEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8493:6)
+    at commitPassiveUnmountOnFiber (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8524:14)
+    at recursivelyTraversePassiveUnmountEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8499:103)
+    at commitPassiveUnmountOnFiber (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8507:6)
+    at recursivelyTraversePassiveUnmountEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8499:103) The above error occurred in the <AppShell> component. React will try to recreate this component tree from scratch using the error boundary you provided, RenderErrorBoundary. @ http://127.0.0.1:5173/@vite/client:298
+[  177823ms] [ERROR] React Router caught the following error during render TypeError: destroy is not a function
+    at Object.react_stack_bottom_frame (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:14182:5)
+    at runWithFiberInDEV (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:944:66)
+    at commitHookEffectListUnmount (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:6926:149)
+    at commitHookPassiveUnmountEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:6939:55)
+    at commitPassiveUnmountEffectsInsideOfDeletedTree_begin (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8574:7)
+    at recursivelyTraversePassiveUnmountEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8493:6)
+    at commitPassiveUnmountOnFiber (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8524:14)
+    at recursivelyTraversePassiveUnmountEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8499:103)
+    at commitPassiveUnmountOnFiber (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8507:6)
+    at recursivelyTraversePassiveUnmountEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8499:103) @ http://127.0.0.1:5173/@vite/client:298

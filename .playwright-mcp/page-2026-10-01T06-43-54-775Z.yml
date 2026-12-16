@@ -1,0 +1,18 @@
+- generic [ref=e81]:
+  - banner [ref=e82]:
+    - button "వెనక్కి" [ref=e101]
+    - progressbar [ref=e84]
+  - main [ref=e85]:
+    - generic [ref=e107]:
+      - heading "మీరు ఎందుకు నేర్చుకుంటున్నారు?" [level=1] [ref=e108]
+      - paragraph [ref=e109]: వర్తించేవన్నీ ఎంచుకోండి — మీ లక్ష్యాలకు తగ్గట్టు పాఠాలు ఉంటాయి.
+      - generic [ref=e110]:
+        - button "ఉద్యోగం & ఇంటర్వ్యూలు" [ref=e111]
+        - button "చదువు & పరీక్షలు" [ref=e112]
+        - button "ప్రయాణం" [ref=e113]
+        - button "రోజువారీ సంభాషణ" [ref=e114]
+        - button "కుటుంబం, స్నేహితులతో మాట్లాడటం" [ref=e115]
+        - button "మాట్లాడటంలో ధైర్యం" [ref=e116]
+  - contentinfo [ref=e96]:
+    - generic [ref=e97]:
+      - button "కొనసాగించండి" [disabled]

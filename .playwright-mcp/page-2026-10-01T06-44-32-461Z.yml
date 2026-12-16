@@ -1,0 +1,26 @@
+- generic [ref=e81]:
+  - banner [ref=e82]:
+    - button "వెనక్కి" [ref=e101]
+    - progressbar [ref=e84]
+  - main [ref=e85]:
+    - generic [ref=e124]:
+      - heading "మీ డేటా, మీ నిర్ణయం" [level=1] [ref=e129]
+      - paragraph [ref=e130]: గోప్యత మొదటి నుంచే ఆన్‌లో ఉంటుంది. మీరు అవును అంటేనే ఏదైనా షేర్ అవుతుంది. సెట్టింగ్‌లలో ఎప్పుడైనా మార్చుకోవచ్చు.
+      - generic [ref=e131]:
+        - generic [ref=e132]:
+          - generic [ref=e133]:
+            - paragraph [ref=e134]: AI మెరుగుపడటానికి సహాయం చేయండి
+            - paragraph [ref=e135]: తెలుగు వారి కోసం మంచి ఓపెన్-సోర్స్ మోడల్స్ తయారు చేయడానికి నా జవాబులను (పేరు లేకుండా) వాడండి.
+          - switch [ref=e136]
+        - generic [ref=e138]:
+          - generic [ref=e139]:
+            - paragraph [ref=e140]: వినియోగ విశ్లేషణ
+            - paragraph [ref=e141]: సమస్యలు సరిచేయడానికి యాప్ వాడకం వివరాలను పేరు లేకుండా పంచుకోండి.
+          - switch [ref=e142]
+        - generic [ref=e144]:
+          - generic [ref=e145]:
+            - paragraph [ref=e146]: గొంతు నమూనాలు
+            - paragraph [ref=e147]: తెలుగు–ఇంగ్లీష్ వాయిస్ మోడల్స్ మెరుగుపడటానికి నా మాట్లాడే సాధన రికార్డింగ్‌లను వాడండి.
+          - switch [ref=e148]
+  - contentinfo [ref=e96]:
+    - button "కొనసాగించండి" [active] [ref=e98]

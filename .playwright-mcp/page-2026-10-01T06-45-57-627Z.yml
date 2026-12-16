@@ -1,0 +1,11 @@
+- generic [ref=f1e2]:
+  - heading "Unexpected Application Error!" [level=2] [ref=f1e3]
+  - heading "destroy is not a function" [level=3] [ref=f1e4]
+  - generic [ref=f1e5]: "TypeError: destroy is not a function at Object.react_stack_bottom_frame (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:14182:5) at runWithFiberInDEV (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:944:66) at commitHookEffectListUnmount (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:6926:149) at commitHookPassiveUnmountEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:6939:55) at commitPassiveUnmountEffectsInsideOfDeletedTree_begin (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8574:7) at recursivelyTraversePassiveUnmountEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8493:6) at commitPassiveUnmountOnFiber (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8524:14) at recursivelyTraversePassiveUnmountEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8499:103) at commitPassiveUnmountOnFiber (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8507:6) at recursivelyTraversePassiveUnmountEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=092e98b5:8499:103)"
+  - paragraph [ref=f1e6]: 💿 Hey developer 👋
+  - paragraph [ref=f1e7]:
+    - text: You can provide a way better UX than this when your app throws errors by providing your own
+    - code [ref=f1e8]: ErrorBoundary
+    - text: or
+    - code [ref=f1e9]: errorElement
+    - text: prop on your route.
