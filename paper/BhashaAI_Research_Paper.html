@@ -1,0 +1,1118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Conversational AI: A Rule-Grounded Neuro-Symbolic Architecture for Adaptive Bidirectional Telugu–English Acquisition via Dual-Gated Language Models</title>
+<style>
+  @page {
+    size: letter portrait;
+    margin: 0.48in 0.52in 0.48in 0.52in;
+  }
+  * {
+    box-sizing: border-box;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+  html, body {
+    margin: 0;
+    padding: 0;
+    font-family: "Times New Roman", Times, Georgia, serif;
+    font-size: 8.7pt;
+    line-height: 1.215;
+    color: #111827;
+    background: #ffffff;
+  }
+  .page {
+    width: 100%;
+    height: 10.04in;
+    max-height: 10.04in;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    page-break-after: always;
+    break-after: page;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+  .page:last-child {
+    page-break-after: auto;
+    break-after: auto;
+  }
+  .page-top {
+    flex: 0 0 auto;
+  }
+  .page-cols {
+    flex: 1 1 auto;
+    column-count: 2;
+    column-gap: 0.22in;
+    column-fill: balance;
+    text-align: justify;
+    hyphens: auto;
+    overflow: hidden;
+  }
+  .page-footer {
+    flex: 0 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 7.5pt;
+    color: #4b5563;
+    border-top: 0.5pt solid #cbd5e1;
+    padding-top: 3pt;
+    margin-top: 4pt;
+  }
+  .running-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 7.3pt;
+    color: #374151;
+    border-bottom: 0.6pt solid #6b7280;
+    padding-bottom: 2.5pt;
+    margin-bottom: 8pt;
+    letter-spacing: 0.15px;
+    white-space: nowrap;
+  }
+  .title-block {
+    text-align: center;
+    margin-bottom: 6pt;
+    padding: 0 6pt;
+  }
+  .paper-title {
+    font-size: 15pt;
+    font-weight: bold;
+    line-height: 1.15;
+    margin: 0 0 5pt 0;
+    color: #000000;
+  }
+  .authors {
+    font-size: 10.8pt;
+    font-weight: bold;
+    margin-bottom: 2pt;
+    color: #111827;
+  }
+  .affiliation {
+    font-size: 9pt;
+    font-style: italic;
+    color: #374151;
+    margin-bottom: 2pt;
+  }
+  .emails {
+    font-family: "Courier New", Courier, monospace;
+    font-size: 8.2pt;
+    color: #1f2937;
+  }
+  .abstract-box {
+    margin-bottom: 5pt;
+    font-size: 8.4pt;
+    line-height: 1.20;
+  }
+  .abstract-box p {
+    margin: 0;
+    text-indent: 0;
+  }
+  .keywords {
+    font-size: 8.5pt;
+    line-height: 1.22;
+    margin-bottom: 8pt;
+    padding-bottom: 5pt;
+    border-bottom: 0.5pt solid #d1d5db;
+  }
+  h2 {
+    font-size: 10pt;
+    font-weight: bold;
+    text-transform: uppercase;
+    text-align: center;
+    margin: 7.5pt 0 4pt 0;
+    letter-spacing: 0.35px;
+    color: #000000;
+    break-after: avoid;
+  }
+  h2.first-h2 {
+    margin-top: 2pt;
+  }
+  h3 {
+    font-size: 9.2pt;
+    font-weight: bold;
+    font-style: italic;
+    margin: 5.5pt 0 2.5pt 0;
+    color: #111827;
+    break-after: avoid;
+  }
+  p {
+    margin: 0 0 3.8pt 0;
+    text-indent: 1em;
+  }
+  p.no-indent {
+    text-indent: 0;
+  }
+  ul, ol {
+    margin: 2.5pt 0 5pt 0;
+    padding-left: 14pt;
+  }
+  li {
+    margin-bottom: 1.8pt;
+  }
+  .eq {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 4.5pt 0;
+    padding: 2.5pt 5pt;
+    background: #f8fafc;
+    border-left: 1.5pt solid #94a3b8;
+    font-family: "Times New Roman", serif;
+    font-size: 8.8pt;
+    break-inside: avoid;
+  }
+  .eq-math {
+    flex: 1;
+    text-align: center;
+  }
+  .eq-num {
+    font-size: 8.4pt;
+    color: #374151;
+    margin-left: 5pt;
+  }
+  .figure-wide {
+    width: 100%;
+    margin: 0 0 7pt 0;
+    padding: 4pt 6pt;
+    border: 0.6pt solid #cbd5e1;
+    border-radius: 2.5pt;
+    background: #ffffff;
+    break-inside: avoid;
+  }
+  .figure-wide svg {
+    width: 100%;
+    max-height: 2.15in;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+  }
+  .figure-wide.arch svg {
+    max-height: 2.38in;
+  }
+  .fig-caption {
+    font-size: 8pt;
+    line-height: 1.2;
+    color: #1f2937;
+    margin-top: 3.5pt;
+    text-align: justify;
+  }
+  .table-box {
+    margin: 4.5pt 0 6pt 0;
+    break-inside: avoid;
+  }
+  .table-box.wide {
+    margin: 0 0 7pt 0;
+  }
+  .table-caption {
+    font-size: 8pt;
+    text-align: center;
+    margin-bottom: 1.8pt;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.15px;
+  }
+  table.academic {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 7.9pt;
+    line-height: 1.18;
+    border-top: 1.1pt solid #000000;
+    border-bottom: 1.1pt solid #000000;
+  }
+  table.academic th {
+    border-bottom: 0.7pt solid #000000;
+    padding: 2.8pt 3.5pt;
+    text-align: left;
+    font-weight: bold;
+    background: #f8fafc;
+  }
+  table.academic td {
+    padding: 2.4pt 3.5pt;
+    border-bottom: 0.3pt solid #e5e7eb;
+    vertical-align: top;
+  }
+  table.academic tr.total-row td {
+    border-top: 0.7pt solid #000000;
+    font-weight: bold;
+    background: #f8fafc;
+  }
+  .alg-box {
+    border-top: 1.1pt solid #000000;
+    border-bottom: 1.1pt solid #000000;
+    margin: 4.5pt 0 6pt 0;
+    padding: 3.5pt 4.5pt;
+    font-size: 8pt;
+    line-height: 1.22;
+    background: #fcfcfd;
+    break-inside: avoid;
+  }
+  .alg-title {
+    font-weight: bold;
+    border-bottom: 0.5pt solid #000000;
+    padding-bottom: 2pt;
+    margin-bottom: 3pt;
+  }
+  .alg-line {
+    font-family: "Times New Roman", serif;
+    margin-bottom: 1.2pt;
+  }
+  .code {
+    font-family: "Courier New", Courier, monospace;
+    font-size: 8pt;
+    background: #f3f4f6;
+    padding: 0.3pt 2pt;
+    border-radius: 1.5pt;
+  }
+  .te-text {
+    font-family: "Kohinoor Telugu", "Noto Sans Telugu", "Arial Unicode MS", sans-serif;
+    font-size: 8.2pt;
+  }
+  .refs {
+    font-size: 7.85pt;
+    line-height: 1.19;
+  }
+  .ref-item {
+    display: flex;
+    margin-bottom: 1.8pt;
+    text-align: justify;
+  }
+  .ref-num {
+    min-width: 18pt;
+  }
+</style>
+</head>
+<body>
+
+<!-- ==================== PAGE 1 ==================== -->
+<div class="page">
+  <div class="page-top">
+    <div class="running-header">
+      <span>IEEE / ACL CONFERENCE PROCEEDINGS (2026)</span>
+      <span>REDDY ET AL.: CONVERSATIONAL AI FOR TELUGU–ENGLISH ACQUISITION</span>
+    </div>
+
+    <div class="title-block">
+      <div class="paper-title">Conversational AI: A Rule-Grounded Neuro-Symbolic Architecture for Adaptive Bidirectional Telugu–English Acquisition via Dual-Gated Language Models</div>
+      <div class="authors">Tanoj Rahul Reddy, Vigna, and Hema Sri</div>
+      <div class="affiliation">Department of Artificial Intelligence and Data Science, Koneru Lakshmaiah Education Foundation (KL University), Vaddeswaram, AP, India</div>
+      <div class="emails">{tanojrahul, vigna, hemasri}@kluniversity.in</div>
+    </div>
+  </div>
+
+  <div class="page-cols">
+    <div class="abstract-box">
+      <p><b><i>Abstract</i>—Over 500 million speakers in India acquire English as a second or foreign language, yet prevailing computer-assisted language learning (CALL) platforms rely on static, pre-authored curricula that lack native-language (L1) grammatical scaffolding and fail to adapt to fine-grained learner error trajectories. Conversely, unconstrained large language model (LLM) tutors frequently hallucinate morphosyntactic explanations, violate target proficiency bounds, or leak target-language scripts into native-language explanations. In this paper, we present <i>Conversational AI</i>, an open-source, neuro-symbolic, adaptive language learning platform engineered for bidirectional Telugu &harr; English (<span class="code">te-en</span> and <span class="code">en-te</span>) acquisition across CEFR levels A1–C1. Rather than permitting generative models to invent grammatical pedagogy, Conversational AI strictly decouples canonical linguistic knowledge from dynamic exercise synthesis: human-curated contrastive rulebooks (28 bidirectional rules with 14 compiled morphosyntactic regular-expression lints) and CEFR structural constraints serve as an immutable source of truth retrieved via a hybrid Chroma/lexical RAG layer. Every generated learning artifact across seven interactive modalities passes through a cyclic LangGraph state machine with two sequential verification gates: (i) a deterministic Unicode script, regex lint, and CEFR sentence/passage length verifier, and (ii) a rubric-aligned LLM-as-a-Judge operating at <i>T</i> = 0.0 with non-compensatory safety and correctness gating. Learner progression is governed by a staircase CEFR placement engine, a two-regime exponential moving average (EMA) skill tracker, an Upper Confidence Bound (UCB1) multi-armed bandit optimizing a <i>desirable-difficulty</i> reward peaked at &tau;* = 0.75, and a context-injected SuperMemo-2 (SM-2) spaced-repetition scheduler. Empirical evaluation across 70 bilingual generation tasks and 40 Monte Carlo multi-step learner simulations demonstrates a 0.0% unverified-content leakage rate, a mean composite judge score of 0.888 &plusmn; 0.015, and a +44.6% improvement in balanced cross-skill mastery over greedy exploitation baselines.</b></p>
+    </div>
+
+    <div class="keywords">
+      <b><i>Index Terms</i>—Conversational AI, Computer-Assisted Language Learning (CALL), Telugu–English NLP, Neuro-Symbolic AI, Retrieval-Augmented Generation (RAG), LLM-as-a-Judge, Multi-Armed Bandits (UCB1), Spaced Repetition (SM-2).</b>
+    </div>
+
+    <h2>I. Introduction</h2>
+    <p class="no-indent">English proficiency in multilingual developing economies such as India serves as a critical socioeconomic multiplier, directly governing access to higher education, technical documentation, and salaried employment. For native speakers of Telugu—a South-Central Dravidian language spoken by over 85 million individuals primarily in Andhra Pradesh and Telangana—acquiring English entails bridging profound typological divergences. Telugu is an agglutinative, head-final, Subject–Object–Verb (SOV) language featuring postpositional case markers, null-copula equative clauses (e.g., omitting an explicit verb "to be" in present-tense nominal predicates such as <span class="te-text">నేను విద్యార్థిని</span>, literally <i>"I student"</i>), and morphological honorific distinctions (<span class="te-text">నువ్వు</span> <i>nuvvu</i> vs. <span class="te-text">మీరు</span> <i>meeru</i>) without an indefinite/definite article system. English, by contrast, is an analytic, head-initial Subject–Verb–Object (SVO) language requiring obligatory copulas (<i>am/is/are</i>), prepositions, and determiners (<i>a/an/the</i>).</p>
+
+    <p>Prevailing commercial CALL platforms exhibit three structural deficiencies when deployed to rural and semi-urban Indian learners:</p>
+    <ol>
+      <li><b>Static, L1-Agnostic Curricula:</b> Mainstream applications deliver identical static drills regardless of the learner's native language, failing to remediate predictable L1&rarr;L2 negative transfer errors such as SOV word-order transfer (<i>"I rice eat"</i>), article omission (<i>"She is doctor"</i>), double past marking (<i>"didn't went"</i>), or modal pleonasm (<i>"can able to"</i>).</li>
+      <li><b>Unverified Generative Hallucinations:</b> While recent LLM conversational wrappers synthesize dynamic text, unconstrained generators frequently violate CEFR complexity bounds, mix scripts (leaking Latin tokens into Telugu explanations or Telugu script into English target fields), generate unsolvable multiple-choice items, or hallucinate grammatical rules.</li>
+      <li><b>Myopic Scheduling and Economic Barriers:</b> Commercial subscriptions cost ₹500–₹2,000/month, excluding rural demographics, while naive adaptive schedulers maximize raw accuracy rather than maintaining learners within Vygotsky's Zone of Proximal Development (ZPD) [1] and Bjork's <i>desirable difficulty</i> regime [2].</li>
+    </ol>
+
+    <p>To overcome these limitations, we design and implement <b>Conversational AI</b>, an open-source, privacy-preserving, neuro-symbolic language learning platform. Our foundational architectural invariant is that <i>generative AI models author dynamic exercises, stories, and personalized feedback, but never author the underlying grammatical rules</i>. Canonical linguistic rules reside in versioned, human-authored contrastive YAML rulebooks and are strictly enforced via a dual-stage verification loop prior to learner delivery.</p>
+
+    <h3>A. Primary Contributions</h3>
+    <ul>
+      <li><b>Contrastive Rule-Grounded RAG &amp; Dual-Gate LangGraph Pipeline:</b> We formulate a 4-node cyclic state machine (<span class="code">retrieve</span> &rarr; <span class="code">generate</span> &rarr; <span class="code">check</span> &rarr; <span class="code">judge</span>) grounded in 28 bidirectional Telugu–English contrastive rules and 16 thematic vocabulary banks, enforcing both deterministic morphosyntactic/Unicode invariants (Gate 1) and a non-compensatory 6-axis LLM-Judge rubric (Gate 2) with bounded self-correction (<i>k</i> &le; 3) and deterministic rulebook fallback.</li>
+      <li><b>Desirable-Difficulty UCB1 Bandit &amp; Two-Regime Mastery Model:</b> We cast activity modality selection as a stochastic multi-armed bandit optimizing a triangular reward <i>r</i>(<i>s</i>) = max(0, 1 &minus; 2|<i>s</i> &minus; 0.75|) that penalizes both trivial boredom (<i>s</i> &rarr; 1) and excessive frustration (<i>s</i> &rarr; 0), paired with a cold-start-aware EMA skill tracker across six linguistic competencies.</li>
+      <li><b>Context-Injected SM-2 Spaced Repetition:</b> Beyond isolated flashcard reviews, our modified SM-2 engine dynamically injects up to <i>k</i> = 6 due or highest-error-rate lemmas directly into the generation prompts of subsequent reading passages, listening scripts, and writing prompts, while preventing interval inflation on implicit exposures.</li>
+      <li><b>Cheat-Resistant Bilingual PWA &amp; Consent-Gated SFT Pipeline:</b> We deliver a full-stack FastAPI + React 19 PWA featuring server-side answer-key stripping, first-answer probe locking, CrewAI multi-agent weekly study planning, and an opt-in pseudonymous JSONL exporter for QLoRA fine-tuning.</li>
+    </ul>
+  </div>
+
+  <div class="page-footer">
+    <span>Koneru Lakshmaiah Education Foundation (KL University)</span>
+    <span>Page 1 of 5</span>
+  </div>
+</div>
+
+<!-- ==================== PAGE 2 ==================== -->
+<div class="page">
+  <div class="page-top">
+    <div class="running-header">
+      <span>IEEE / ACL CONFERENCE PROCEEDINGS (2026)</span>
+      <span>REDDY ET AL.: CONVERSATIONAL AI FOR TELUGU–ENGLISH ACQUISITION</span>
+    </div>
+
+    <div class="figure-wide arch">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 390" width="1100" height="390" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#047857"/>
+    </marker>
+  </defs>
+  <rect width="1100" height="390" fill="#ffffff"/>
+
+  <!-- Layer 1: Client & PWA -->
+  <rect x="14" y="16" width="190" height="356" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+  <rect x="14" y="16" width="190" height="28" rx="8" fill="#1e3a8a"/>
+  <text x="109" y="35" fill="#ffffff" font-size="11.5" font-weight="bold" text-anchor="middle">1. BILINGUAL PWA CLIENT</text>
+
+  <rect x="26" y="58" width="166" height="52" rx="6" fill="#ffffff" stroke="#3b82f6" stroke-width="1.2"/>
+  <text x="109" y="77" fill="#0f172a" font-size="11" font-weight="bold" text-anchor="middle">React 19 + Vite PWA</text>
+  <text x="109" y="93" fill="#475569" font-size="9.5" text-anchor="middle">Telugu (te) / English (en) UI</text>
+  <text x="109" y="105" fill="#475569" font-size="9" text-anchor="middle">Workbox Offline Cache</text>
+
+  <rect x="26" y="122" width="166" height="52" rx="6" fill="#ffffff" stroke="#3b82f6" stroke-width="1.2"/>
+  <text x="109" y="141" fill="#0f172a" font-size="11" font-weight="bold" text-anchor="middle">7 Interactive Modalities</text>
+  <text x="109" y="156" fill="#475569" font-size="9.5" text-anchor="middle">Lesson, Flashcards, Quiz,</text>
+  <text x="109" y="168" fill="#475569" font-size="9.5" text-anchor="middle">Reading, Writing, Listening, Cheat</text>
+
+  <rect x="26" y="186" width="166" height="48" rx="6" fill="#ffffff" stroke="#3b82f6" stroke-width="1.2"/>
+  <text x="109" y="205" fill="#0f172a" font-size="11" font-weight="bold" text-anchor="middle">Web Speech Synthesis</text>
+  <text x="109" y="221" fill="#475569" font-size="9.5" text-anchor="middle">BCP-47 te-IN &amp; en-IN TTS</text>
+
+  <rect x="26" y="246" width="166" height="52" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2" stroke-dasharray="4,2"/>
+  <text x="109" y="265" fill="#1e3a8a" font-size="10.5" font-weight="bold" text-anchor="middle">Edge / Local SLM Mode</text>
+  <text x="109" y="280" fill="#334155" font-size="9" text-anchor="middle">Low-latency grammar &amp; rank</text>
+  <text x="109" y="292" fill="#334155" font-size="9" text-anchor="middle">Thermal/bandwidth fallback</text>
+
+  <rect x="26" y="310" width="166" height="48" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.2"/>
+  <text x="109" y="329" fill="#0f172a" font-size="10.5" font-weight="bold" text-anchor="middle">Privacy &amp; Consent UI</text>
+  <text x="109" y="344" fill="#475569" font-size="9" text-anchor="middle">Opt-in Training Telemetry</text>
+
+  <!-- Layer 2: API & Adaptive Learner Model -->
+  <rect x="232" y="16" width="215" height="356" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+  <rect x="232" y="16" width="215" height="28" rx="8" fill="#0f766e"/>
+  <text x="339" y="35" fill="#ffffff" font-size="11.5" font-weight="bold" text-anchor="middle">2. ADAPTIVE LEARNER ENGINE</text>
+
+  <rect x="244" y="58" width="191" height="48" rx="6" fill="#ffffff" stroke="#0d9488" stroke-width="1.2"/>
+  <text x="339" y="76" fill="#0f172a" font-size="11" font-weight="bold" text-anchor="middle">FastAPI Gateway &amp; JWT Auth</text>
+  <text x="339" y="92" fill="#475569" font-size="9.5" text-anchor="middle">Answer-Key Stripping &amp; Lock</text>
+
+  <rect x="244" y="118" width="191" height="54" rx="6" fill="#ffffff" stroke="#0d9488" stroke-width="1.2"/>
+  <text x="339" y="136" fill="#0f172a" font-size="11" font-weight="bold" text-anchor="middle">Staircase Placement Engine</text>
+  <text x="339" y="151" fill="#475569" font-size="9.5" text-anchor="middle">CEFR A1–C1 (B=3, τ_pass=2)</text>
+  <text x="339" y="163" fill="#475569" font-size="9" text-anchor="middle">36 Vetted Diagnostic Items</text>
+
+  <rect x="244" y="184" width="191" height="58" rx="6" fill="#f0fdf4" stroke="#059669" stroke-width="1.4"/>
+  <text x="339" y="202" fill="#065f46" font-size="11" font-weight="bold" text-anchor="middle">UCB1 Desirable-Difficulty Bandit</text>
+  <text x="339" y="217" fill="#334155" font-size="9.5" text-anchor="middle">Sweet-spot r(s) = max(0, 1-2|s-0.75|)</text>
+  <text x="339" y="231" fill="#334155" font-size="9.5" text-anchor="middle">Two-Regime EMA Skill Mastery</text>
+
+  <rect x="244" y="254" width="191" height="52" rx="6" fill="#ffffff" stroke="#0d9488" stroke-width="1.2"/>
+  <text x="339" y="272" fill="#0f172a" font-size="11" font-weight="bold" text-anchor="middle">SM-2 Spaced Repetition</text>
+  <text x="339" y="287" fill="#475569" font-size="9.5" text-anchor="middle">Due + Weakest-Seen Word Injection</text>
+  <text x="339" y="299" fill="#475569" font-size="9" text-anchor="middle">Mastery threshold I ≥ 21 days</text>
+
+  <rect x="244" y="316" width="191" height="44" rx="6" fill="#ffffff" stroke="#0d9488" stroke-width="1.2"/>
+  <text x="339" y="334" fill="#0f172a" font-size="10.5" font-weight="bold" text-anchor="middle">CrewAI Weekly Study Planner</text>
+  <text x="339" y="349" fill="#475569" font-size="9" text-anchor="middle">Analyst + Curriculum Planner Agents</text>
+
+  <!-- Layer 3: LangGraph Orchestrator -->
+  <rect x="475" y="16" width="375" height="356" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+  <rect x="475" y="16" width="375" height="28" rx="8" fill="#4338ca"/>
+  <text x="662" y="34" fill="#ffffff" font-size="10.2" font-weight="bold" text-anchor="middle">3. LANGGRAPH DUAL-GATE VERIFICATION PIPELINE</text>
+
+  <!-- Node 1: Retrieve -->
+  <rect x="492" y="60" width="155" height="54" rx="6" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.4"/>
+  <text x="569" y="78" fill="#312e81" font-size="10.8" font-weight="bold" text-anchor="middle">① Retrieve (Hybrid RAG)</text>
+  <text x="569" y="93" fill="#475569" font-size="9.2" text-anchor="middle">Exact Milestone Rule IDs</text>
+  <text x="569" y="106" fill="#475569" font-size="8.8" text-anchor="middle">+ Chroma / Lexical Top-k</text>
+
+  <!-- Node 2: Generate -->
+  <rect x="678" y="60" width="155" height="54" rx="6" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.4"/>
+  <text x="755" y="78" fill="#312e81" font-size="10.8" font-weight="bold" text-anchor="middle">② Structured Generate</text>
+  <text x="755" y="93" fill="#475569" font-size="9.2" text-anchor="middle">Pydantic v2 Schema</text>
+  <text x="755" y="106" fill="#475569" font-size="8.8" text-anchor="middle">CEFR + SRS Context Prompt</text>
+
+  <!-- Node 3: Gate 1 Deterministic Check -->
+  <rect x="492" y="164" width="155" height="68" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="569" y="183" fill="#78350f" font-size="10.8" font-weight="bold" text-anchor="middle">③ Gate 1: Rule Checker</text>
+  <text x="569" y="198" fill="#78350f" font-size="9.2" text-anchor="middle">Unicode [0C00-0C7F] Script</text>
+  <text x="569" y="211" fill="#78350f" font-size="8.8" text-anchor="middle">14 Regex Lints &amp; Word Limits</text>
+  <text x="569" y="224" fill="#78350f" font-size="8.8" text-anchor="middle">Quiz Option &amp; Safety Audit</text>
+
+  <!-- Node 4: Gate 2 LLM Judge -->
+  <rect x="678" y="164" width="155" height="68" rx="6" fill="#fce7f3" stroke="#db2777" stroke-width="1.5"/>
+  <text x="755" y="183" fill="#831843" font-size="10.8" font-weight="bold" text-anchor="middle">④ Gate 2: LLM Judge</text>
+  <text x="755" y="198" fill="#831843" font-size="9.2" text-anchor="middle">6-Axis CEFR Rubric (T=0.0)</text>
+  <text x="755" y="211" fill="#831843" font-size="8.8" text-anchor="middle">S = min(Σwᵢsᵢ, s_safe, s_corr+0.15)</text>
+  <text x="755" y="224" fill="#831843" font-size="8.8" text-anchor="middle">Threshold τ_judge = 0.70</text>
+
+  <!-- Node 5: Approved / Fallback -->
+  <rect x="492" y="264" width="341" height="46" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="662" y="283" fill="#065f46" font-size="10.8" font-weight="bold" text-anchor="middle">⑤ Approved Artifact Cache or Deterministic Rulebook Fallback</text>
+  <text x="662" y="299" fill="#047857" font-size="9" text-anchor="middle">SHA-256 Content Hash • Upsert New Vocab into SM-2 • Zero Broken Output</text>
+
+  <!-- Model Providers Bar -->
+  <rect x="492" y="322" width="341" height="38" rx="6" fill="#ffffff" stroke="#6366f1" stroke-width="1.2"/>
+  <text x="662" y="339" fill="#1e293b" font-size="10.5" font-weight="bold" text-anchor="middle">Multi-Provider LLM Abstraction Layer</text>
+  <text x="662" y="353" fill="#475569" font-size="9" text-anchor="middle">vLLM (Llama-3-8B / Mistral-7B / QLoRA SLMs) • Gemini 2.5 Flash/Pro • Deterministic Mock</text>
+
+  <!-- Internal LangGraph Arrows -->
+  <line x1="647" y1="87" x2="676" y2="87" stroke="#1d4ed8" stroke-width="1.6" marker-end="url(#arrow-blue)"/>
+  <path d="M 730 114 L 730 132 L 545 132 L 545 162" fill="none" stroke="#1d4ed8" stroke-width="1.6" marker-end="url(#arrow-blue)"/>
+  <line x1="647" y1="198" x2="676" y2="198" stroke="#047857" stroke-width="1.6" marker-end="url(#arrow-green)"/>
+  <text x="662" y="191" fill="#047857" font-size="8.5" font-weight="bold" text-anchor="middle">Pass</text>
+
+  <!-- Self-Correction Retry Loop -->
+  <path d="M 595 164 L 595 148 L 790 148 L 790 116" fill="none" stroke="#b91c1c" stroke-width="1.4" stroke-dasharray="3,2" marker-end="url(#arrow-red)"/>
+  <text x="692" y="144" fill="#b91c1c" font-size="8.5" font-weight="bold" text-anchor="middle">Retry ≤ 3 with Issue Diagnostics</text>
+
+  <line x1="755" y1="232" x2="755" y2="262" stroke="#047857" stroke-width="1.6" marker-end="url(#arrow-green)"/>
+  <text x="780" y="250" fill="#047857" font-size="8.5" font-weight="bold">S ≥ 0.70</text>
+
+  <!-- Layer 4: Knowledge & Storage -->
+  <rect x="878" y="16" width="208" height="356" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+  <rect x="878" y="16" width="208" height="28" rx="8" fill="#334155"/>
+  <text x="982" y="35" fill="#ffffff" font-size="11.5" font-weight="bold" text-anchor="middle">4. KNOWLEDGE &amp; DATA LAYER</text>
+
+  <rect x="890" y="58" width="184" height="62" rx="6" fill="#fffbeb" stroke="#d97706" stroke-width="1.4"/>
+  <text x="982" y="76" fill="#92400e" font-size="10.5" font-weight="bold" text-anchor="middle">Human-Authored Rulebooks</text>
+  <text x="982" y="91" fill="#78350f" font-size="9.5" text-anchor="middle">28 Contrastive Rules (en↔te)</text>
+  <text x="982" y="104" fill="#78350f" font-size="9" text-anchor="middle">14 Regex Lints • CEFR Spec</text>
+  <text x="982" y="115" fill="#b45309" font-size="8.5" font-style="italic" text-anchor="middle">Immutable by AI Generators</text>
+
+  <rect x="890" y="132" width="184" height="50" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.2"/>
+  <text x="982" y="151" fill="#0f172a" font-size="10.5" font-weight="bold" text-anchor="middle">Chroma Vector Store</text>
+  <text x="982" y="166" fill="#475569" font-size="9.5" text-anchor="middle">Cosine HNSW Rule Embeddings</text>
+  <text x="982" y="177" fill="#475569" font-size="9" text-anchor="middle">+ In-Memory Lexical Fallback</text>
+
+  <rect x="890" y="194" width="184" height="56" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.2"/>
+  <text x="982" y="213" fill="#0f172a" font-size="10.5" font-weight="bold" text-anchor="middle">Relational Store (SQLAlchemy)</text>
+  <text x="982" y="228" fill="#475569" font-size="9.5" text-anchor="middle">15 Tables: Users, SRS, Bandit,</text>
+  <text x="982" y="241" fill="#475569" font-size="9" text-anchor="middle">Milestones, Consents, Attempts</text>
+
+  <rect x="890" y="262" width="184" height="46" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.2"/>
+  <text x="982" y="281" fill="#0f172a" font-size="10.5" font-weight="bold" text-anchor="middle">Curriculum &amp; Seed Banks</text>
+  <text x="982" y="296" fill="#475569" font-size="9.5" text-anchor="middle">24 Milestones • 102 Core Lemmas</text>
+
+  <rect x="890" y="318" width="184" height="42" rx="6" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.2"/>
+  <text x="982" y="336" fill="#166534" font-size="10.5" font-weight="bold" text-anchor="middle">Consent-Gated JSONL Exporter</text>
+  <text x="982" y="350" fill="#15803d" font-size="9" text-anchor="middle">Pseudonymous SFT / DPO Corpus</text>
+
+  <!-- Cross-Layer Arrows -->
+  <line x1="204" y1="90" x2="230" y2="90" stroke="#1e293b" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="230" y1="145" x2="204" y2="145" stroke="#1e293b" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="447" y1="90" x2="490" y2="90" stroke="#1e293b" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="490" y1="285" x2="447" y2="285" stroke="#047857" stroke-width="1.6" marker-end="url(#arrow-green)"/>
+  <line x1="890" y1="90" x2="835" y2="90" stroke="#1e293b" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="890" y1="158" x2="649" y2="158" stroke="#64748b" stroke-width="1.2" stroke-dasharray="3,2"/>
+</svg>
+      <div class="fig-caption"><b>Fig. 1.</b> End-to-end four-tier system architecture of <b>Conversational AI</b>: (1) Bilingual React 19 PWA client supporting 7 interactive activity modalities, offline caching, and BCP-47 speech synthesis; (2) Adaptive Learner Engine housing the staircase CEFR placement diagnostic, UCB1 desirable-difficulty bandit, two-regime EMA skill tracker, SM-2 scheduler, and CrewAI study planner; (3) LangGraph 4-node cyclic generation and dual-gate verification pipeline; and (4) Knowledge and Persistence layer with human-authored contrastive rulebooks, Chroma vector store, 15-table relational database, and consent-gated SFT exporter.</div>
+    </div>
+  </div>
+
+  <div class="page-cols">
+    <h2 class="first-h2">II. Related Work</h2>
+    <p class="no-indent"><b>Intelligent Tutoring Systems and Knowledge Tracing.</b> Classical intelligent tutoring systems model learner state via Bayesian Knowledge Tracing (BKT) [3] or Item Response Theory (IRT) over static question banks. In second-language acquisition, Settles and Meeder [4] proposed Half-Life Regression (HLR) at Duolingo to estimate lexical retention, extending Wozniak's SuperMemo-2 (SM-2) algorithm [5]. However, static-bank schedulers cannot dynamically compose fresh reading narratives or listening dialogues that weave a specific learner's decaying vocabulary into level-appropriate grammatical structures.</p>
+
+    <p><b>LLMs in Education and Automated Evaluation.</b> Generative models have enabled open-ended conversational practice and automated essay feedback [6]. Yet evaluations of Indian language NLP demonstrate that unconstrained generation in low-resource Dravidian languages suffers from frequent code-mixing, script corruption, and morphological hallucinations [7]. Zheng et al. [8] formalized the <i>LLM-as-a-Judge</i> paradigm for rubric-driven evaluation. Conversational AI advances this paradigm by coupling a temperature-zero LLM Judge with a preceding deterministic symbolic verifier (<span class="code">checker.py</span>) and a non-compensatory aggregation operator that prevents high fluency scores from masking grammatical or safety violations.</p>
+
+    <p><b>Bandit Algorithms in Pedagogical Sequencing.</b> Clement et al. [9] showed that Upper Confidence Bound (UCB1) [10] multi-armed bandits effectively personalize educational activity sequences. Motivated by cognitive psychology findings that optimal learning occurs around a 75%–85% accuracy sweet spot [11], Conversational AI formulates a non-monotonic desirable-difficulty bandit reward that steers learners toward moderately challenging modalities.</p>
+
+    <h2>III. System Architecture</h2>
+    <p class="no-indent">As illustrated in Fig. 1, Conversational AI is organized into four decoupled layers capable of running against on-premise GPU clusters via vLLM OpenAI-compatible servers, cloud inference APIs (Google Gemini 2.5 Flash/Pro), or a deterministic rulebook-driven <span class="code">MockProvider</span> for zero-cost offline testing.</p>
+
+    <h3>A. Bilingual PWA Client &amp; Zero-Cost Speech Synthesis</h3>
+    <p class="no-indent">The frontend is built with React 19, TypeScript, Tailwind CSS v4, and TanStack Query, compiled as an offline-capable Progressive Web App via Workbox (<span class="code">vite-plugin-pwa</span>). The interface provides complete bilingual localization (<span class="code">i18n/te.ts</span> and <span class="code">i18n/en.ts</span>), allowing learners to navigate dashboards, grammar explanations, and analytics entirely in Telugu or English. Audio synthesis utilizes the browser's native Web Speech API (<span class="code">speechSynthesis</span>) with automatic BCP-47 voice resolution (<span class="code">te-IN</span> for Telugu and <span class="code">en-IN</span>/<span class="code">en-US</span> for English) at a pedagogically calibrated speech rate of 0.92&times;.</p>
+
+    <h3>B. FastAPI Gateway &amp; Assessment Integrity</h3>
+    <p class="no-indent">The backend exposes 20 REST endpoints partitioned across six modular routers (<span class="code">auth</span>, <span class="code">me</span>, <span class="code">placement</span>, <span class="code">learning</span>, <span class="code">practice</span>, and <span class="code">community</span>) backed by a 15-table SQLAlchemy 2.0 relational schema. To maintain leaderboard integrity across the daily 60-second <i>Word Rush</i> game and milestone evaluations, three security invariants are enforced:</p>
+    <ul>
+      <li><b>Server-Side Key Stripping:</b> The serializer <span class="code">public_payload()</span> strips all <span class="code">answer</span> and <span class="code">explanation</span> keys from <span class="code">quiz</span>, <span class="code">reading</span>, and <span class="code">listening</span> items prior to network transmission.</li>
+      <li><b>First-Answer Probe Locking:</b> When a learner triggers the instant-check endpoint (<span class="code">POST /content/{id}/check</span>) on question <i>q<sub>i</sub></i>, the server persists their initial choice in an immutable map <span class="code">first_answers[q_i]</span>. Subsequent probes or final submissions evaluate strictly against the locked first answer, defeating multiple-choice brute-forcing.</li>
+      <li><b>Tenant Isolation:</b> Generated content records are scoped to <span class="code">user_id</span>; cross-account requests return HTTP <span class="code">404</span>.</li>
+    </ul>
+
+    <h3>C. Contrastive Linguistic Rulebooks</h3>
+    <p class="no-indent">Rather than relying on parametric LLM memory for grammar instruction, Conversational AI maintains human-authored contrastive YAML rulebooks under <span class="code">Backend/data/rulebook/</span>:</p>
+    <ul>
+      <li><b>English for Telugu Speakers (<span class="code">en_for_te.yaml</span>):</b> Encodes 19 contrastive rules across CEFR A1–B2 (Table I) with 14 compiled regular-expression lints and phonetic exception lookaheads.</li>
+      <li><b>Telugu for English Speakers (<span class="code">te_for_en.yaml</span>):</b> Encodes 9 rules across CEFR A1–A2 covering Telugu abugida script (<span class="te-text">అచ్చులు, హల్లులు, గుణింతాలు</span>), pronoun respect (<span class="te-text">నువ్వు/మీరు</span>), zero-copula equatives, SOV word order, postpositions (<span class="te-text">లో, మీద, కి</span>), verb agreement endings, interrogative <span class="te-text">-ఆ</span> clitics, and <span class="te-text">లేదు/కాదు</span> negation.</li>
+    </ul>
+  </div>
+
+  <div class="page-footer">
+    <span>Koneru Lakshmaiah Education Foundation (KL University)</span>
+    <span>Page 2 of 5</span>
+  </div>
+</div>
+
+<!-- ==================== PAGE 3 ==================== -->
+<div class="page">
+  <div class="page-top">
+    <div class="running-header">
+      <span>IEEE / ACL CONFERENCE PROCEEDINGS (2026)</span>
+      <span>REDDY ET AL.: CONVERSATIONAL AI FOR TELUGU–ENGLISH ACQUISITION</span>
+    </div>
+
+    <div class="table-box wide">
+      <div class="table-caption">Table I: Representative Contrastive Grammar Rules and Deterministic Regex Lints in the Conversational AI Rulebook</div>
+      <table class="academic">
+        <thead>
+          <tr>
+            <th style="width:12%">Rule ID</th>
+            <th style="width:5%">CEFR</th>
+            <th style="width:26%">Contrastive Typological Principle (Telugu L1 &harr; English L2)</th>
+            <th style="width:25%">Canonical Contrastive Error Pair (Wrong &rarr; Right)</th>
+            <th style="width:32%">Compiled Regex Lint &amp; Exception Lookahead</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="code">en.a1.be_verb</span></td>
+            <td>A1</td>
+            <td>Telugu equative clauses omit present copula (<span class="te-text">నేను విద్యార్థిని</span>); English requires <i>am/is/are</i>.</td>
+            <td><i>"I student."</i> &rarr; <i>"I am a student."</i></td>
+            <td><span class="code">I (?:is|are)</span>, <span class="code">(he|she|it) are</span></td>
+          </tr>
+          <tr>
+            <td><span class="code">en.a1.articles</span></td>
+            <td>A1</td>
+            <td>Telugu lacks articles; English requires phonetic <i>a</i> (consonant sound) vs. <i>an</i> (vowel sound).</td>
+            <td><i>"She is a apple."</i> &rarr; <i>"She is an apple."</i></td>
+            <td><span class="code">a (?=[aeiou]w)</span> exc: <i>a uni*, a use*, a one, a euro</i><br><span class="code">an (?=[bcdfg...]w)</span> exc: <i>an hour, an honest, an mba</i></td>
+          </tr>
+          <tr>
+            <td><span class="code">en.a1.present_simple</span></td>
+            <td>A1</td>
+            <td>English 3rd-person singular requires <i>-s/-es</i>; <i>does</i> auxiliary strips main verb inflection.</td>
+            <td><i>"He go to school."</i> &rarr; <i>"He goes to school."</i></td>
+            <td><span class="code">(he|she|it) (go|do|have|work|live|eat|play)</span></td>
+          </tr>
+          <tr>
+            <td><span class="code">en.a2.countable</span></td>
+            <td>A2</td>
+            <td>Uncountable mass nouns (<i>water, milk, money, info</i>) take <i>much</i> and singular agreement.</td>
+            <td><i>"How many water?"</i> &rarr; <i>"How much water?"</i></td>
+            <td><span class="code">(many|a few|two) (water|milk|rice|money|information)</span></td>
+          </tr>
+          <tr>
+            <td><span class="code">en.a2.past_simple</span></td>
+            <td>A2</td>
+            <td>Negative past uses <i>didn't</i> + base verb; double past marking is ungrammatical.</td>
+            <td><i>"I didn't went home."</i> &rarr; <i>"I didn't go home."</i></td>
+            <td><span class="code">did(?:n't| not) (went|ate|saw|came|took|made|gave)</span></td>
+          </tr>
+          <tr>
+            <td><span class="code">en.b1.modals</span></td>
+            <td>B1</td>
+            <td>Modals (<i>can, should, must</i>) take bare infinitives without <i>to</i> or redundant <i>able to</i>.</td>
+            <td><i>"I can able to swim."</i> &rarr; <i>"I can swim."</i></td>
+            <td><span class="code">can able to</span>, <span class="code">(can|must|should) to w+</span></td>
+          </tr>
+          <tr>
+            <td><span class="code">te.a1.sov</span> &amp; <span class="code">copula</span></td>
+            <td>A1</td>
+            <td>Telugu places finite verb at clause end (SOV) and omits copula in nominal predicates.</td>
+            <td><span class="te-text">నేను తింటాను అన్నం</span> &rarr; <span class="te-text">నేను అన్నం తింటాను</span></td>
+            <td>Unicode block check <span class="code">[ఀ-౿]</span> on all Telugu fields</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="page-cols">
+    <h2 class="first-h2">IV. Methodology &amp; Mathematical Formulation</h2>
+
+    <h3>A. Adaptive Staircase Placement Diagnostic</h3>
+    <p class="no-indent">New learners complete an adaptive placement test drawn from a vetted bank of 36 diagnostic items (25 English items across A1–C1, 11 Telugu items across A1–A2). Let <i>L</i> = (A1, A2, B1, B2, C1) denote the ordered proficiency tiers indexed by <i>j</i> &in; {0, &dots;, |<i>L</i>| &minus; 1}. Starting at the learner's self-assessed index <i>j</i><sub>0</sub>, the engine administers a block of <i>B</i> = 3 items at tier <i>j</i> sampled deterministically via seed <span class="code">hash(session_id, |asked|)</span>. Let <i>c<sub>j</sub></i> &in; {0, 1, 2, 3} be the block score and &tau;<sub>pass</sub> = 2:</p>
+
+    <div class="eq">
+      <div class="eq-math">
+        <i>j</i><sub>next</sub> = 
+        { <i>j</i> + 1 if <i>c<sub>j</sub></i> &ge; 2 &and; (<i>j</i>+1) &notin; <i>F</i>; &nbsp;
+          <i>j</i> &minus; 1 if <i>c<sub>j</sub></i> &lt; 2 &and; (<i>j</i>&minus;1) &notin; <i>P</i>&cup;<i>F</i>; &nbsp;
+          stop otherwise }
+      </div>
+      <div class="eq-num">(1)</div>
+    </div>
+
+    <p class="no-indent">where <i>P</i> and <i>F</i> record passed and failed tier indices. Upon termination, the assigned CEFR level is &ell;* = <i>L</i>[max(<i>P</i>)] if <i>P</i> &ne; &empty;, else A1. All curriculum milestones <i>m</i> with idx(<i>m</i>.cefr) &le; idx(&ell;*) are immediately unlocked for review or progression.</p>
+
+    <h3>B. Hybrid Lexical–Vector Rule Retrieval (RAG)</h3>
+    <p class="no-indent">For a target milestone <i>m</i> with required rule IDs <i>R<sub>m</sub></i> and vocabulary themes &Theta;<sub><i>m</i></sub>, the <span class="code">retrieve</span> node fetches exact rules <span class="code">book.many(R_m)</span> and queries the retriever for supplementary cross-milestone rules. In production mode, rule documents <i>d</i>(<i>r</i>) are indexed in a self-hosted Chroma HNSW cosine collection (<span class="code">rulebook_{lang}</span>). In lightweight or offline mode, <span class="code">MemoryRetriever</span> computes length-regularized token overlap across Unicode word and Telugu characters <i>T</i>(&middot;) &sub; <span class="code">[wఀ-౿']+</span>:</p>
+
+    <div class="eq">
+      <div class="eq-math">
+        score(<i>q</i>, <i>r</i>) = [ &Sigma;<sub><i>t</i> &in; <i>T</i>(<i>d</i>(<i>r</i>))</sub> <b>1</b>(<i>t</i> &in; <i>T</i>(<i>q</i>)) ] / max(1, |<i>T</i>(<i>d</i>(<i>r</i>))|<sup>0.5</sup>)
+      </div>
+      <div class="eq-num">(2)</div>
+    </div>
+
+    <h3>C. LangGraph Dual-Gate Verification &amp; LLM Judge</h3>
+    <p class="no-indent">Content generation is executed by a compiled LangGraph state machine (<span class="code">pipeline.py</span>, Algorithm 1) with nodes <span class="code">retrieve</span>, <span class="code">generate</span>, <span class="code">check</span>, and <span class="code">judge</span>, bounded by <i>K</i><sub>max</sub> = 3 attempts.</p>
+
+    <div class="alg-box">
+      <div class="alg-title">Algorithm 1: LangGraph Dual-Gate Generation &amp; Verification</div>
+      <div class="alg-line"><b>Input:</b> Context <i>C</i> = &lang;kind, L1, L2, &ell;, <i>R<sub>m</sub></i>, &Theta;<sub><i>m</i></sub>, <i>d</i>, <i>W</i><sub>due</sub>, <i>S</i><sub>weak</sub>&rang;</div>
+      <div class="alg-line"><b>Output:</b> Verified structured artifact <i>P</i>* with status <span class="code">approved</span></div>
+      <div class="alg-line">1: <i>R</i><sub>text</sub> &larr; RetrieveRules(<i>R<sub>m</sub></i>, <i>T<sub>m</sub></i>, &Theta;<sub><i>m</i></sub>); &nbsp; <i>k</i> &larr; 0; &nbsp; <i>F</i> &larr; &empty;</div>
+      <div class="alg-line">2: <b>while</b> <i>k</i> &lt; <i>K</i><sub>max</sub> (where <i>K</i><sub>max</sub> = 3) <b>do</b></div>
+      <div class="alg-line">3: &nbsp;&nbsp; <i>k</i> &larr; <i>k</i> + 1</div>
+      <div class="alg-line">4: &nbsp;&nbsp; <i>P<sub>k</sub></i> &larr; LLM<sub>gen</sub>(Prompt(<i>C</i>, <i>R</i><sub>text</sub>, <i>F</i>), Schema[kind], <i>T</i> = 0.7)</div>
+      <div class="alg-line">5: &nbsp;&nbsp; <b>if</b> <i>P<sub>k</sub></i> = None <b>then continue</b></div>
+      <div class="alg-line">6: &nbsp;&nbsp; <i>I</i><sub>rule</sub> &larr; CheckDeterministic(<i>P<sub>k</sub></i>, kind, L1, L2, &ell;) &nbsp;<i>// Gate 1</i></div>
+      <div class="alg-line">7: &nbsp;&nbsp; <b>if</b> <i>I</i><sub>rule</sub> &ne; &empty; <b>and</b> <i>k</i> &lt; <i>K</i><sub>max</sub> <b>then</b> <i>F</i> &larr; <i>I</i><sub>rule</sub>; <b>continue</b></div>
+      <div class="alg-line">8: &nbsp;&nbsp; <i>V<sub>k</sub></i> &larr; LLM<sub>judge</sub>(<i>P<sub>k</sub></i>, <i>R</i><sub>text</sub>, <i>I</i><sub>rule</sub>, <i>T</i> = 0.0) &nbsp;<i>// Gate 2</i></div>
+      <div class="alg-line">9: &nbsp;&nbsp; <b>if</b> <i>I</i><sub>rule</sub> = &empty; <b>and</b> <i>S</i><sub>overall</sub>(<i>V<sub>k</sub></i>) &ge; &tau;<sub>judge</sub> (0.70) <b>then return</b> <i>P<sub>k</sub></i></div>
+      <div class="alg-line">10: &nbsp; <i>F</i> &larr; <i>I</i><sub>rule</sub> &cup; <i>V<sub>k</sub></i>.issues &cup; <i>V<sub>k</sub></i>.suggestions</div>
+      <div class="alg-line">11: <b>end while</b></div>
+      <div class="alg-line">12: <b>return</b> RulebookFallback(<i>C</i>) &nbsp;<i>// Deterministic safety net</i></div>
+    </div>
+
+    <div class="table-box">
+      <div class="table-caption">Table II: CEFR Complexity Bounds Enforced by Gate 1 (<span class="code">cefr.yaml</span>)</div>
+      <table class="academic">
+        <thead>
+          <tr>
+            <th>Level</th>
+            <th>Cambridge Band</th>
+            <th>Max Sent. <i>L</i><sub>max</sub></th>
+            <th>Passage Words</th>
+            <th>Gate 1 Ceiling</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><b>A1</b></td><td>Pre-A2 Starters</td><td>9 words</td><td>40–80</td><td>&le;14 / &le;120</td></tr>
+          <tr><td><b>A2</b></td><td>A2 Key (KET)</td><td>13 words</td><td>80–140</td><td>&le;20 / &le;210</td></tr>
+          <tr><td><b>B1</b></td><td>B1 Preliminary</td><td>18 words</td><td>140–220</td><td>&le;28 / &le;330</td></tr>
+          <tr><td><b>B2</b></td><td>B2 First (FCE)</td><td>24 words</td><td>200–320</td><td>&le;38 / &le;480</td></tr>
+          <tr><td><b>C1</b></td><td>C1 Advanced</td><td>32 words</td><td>250–400</td><td>&le;51 / &le;600</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="no-indent"><b>Gate 1 (Deterministic Symbolic Verifier):</b> Given candidate payload <i>P<sub>k</sub></i>, <span class="code">check_content()</span> separates target strings <i>S</i><sub>tgt</sub> and native strings <i>S</i><sub>nat</sub> and verifies: (1) <i>Unicode Script Disjointness</i>—every Telugu field must match <span class="code">[ఀ-౿]</span> and every English field must contain zero Telugu codepoints; (2) <i>Rulebook Regex Lints</i>—zero matches across all 14 morphosyntactic error patterns; (3) <i>Psychometric Option Integrity</i>—at least 2 distinct options per MCQ with the answer key present in <span class="code">options</span>; and (4) <i>CEFR Length Ceilings</i>—passage word count &le; 1.5<i>w</i><sub>max</sub>(&ell;) and maximum sentence length &le; 1.6<i>L</i><sub>max</sub>(&ell;) (Table II).</p>
+  </div>
+
+  <div class="page-footer">
+    <span>Koneru Lakshmaiah Education Foundation (KL University)</span>
+    <span>Page 3 of 5</span>
+  </div>
+</div>
+
+<!-- ==================== PAGE 4 ==================== -->
+<div class="page">
+  <div class="page-top">
+    <div class="running-header">
+      <span>IEEE / ACL CONFERENCE PROCEEDINGS (2026)</span>
+      <span>REDDY ET AL.: CONVERSATIONAL AI FOR TELUGU–ENGLISH ACQUISITION</span>
+    </div>
+
+    <div class="figure-wide">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 300" width="1020" height="300" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1020" height="300" fill="#ffffff"/>
+
+  <!-- PANEL A: UCB1 Bandit Convergence -->
+  <text x="270" y="24" fill="#0f172a" font-size="12.5" font-weight="bold" text-anchor="middle">(a) Multi-Skill Mastery Trajectory Across Scheduling Policies (40 Trials)</text>
+  <rect x="65" y="40" width="410" height="205" fill="#fafafa" stroke="#cbd5e1" stroke-width="1.2"/>
+
+  <!-- Gridlines Panel A -->
+  <line x1="65" y1="245.0" x2="475" y2="245.0" stroke="#e2e8f0" stroke-width="1"/>
+            <text x="58" y="248.5" fill="#475569" font-size="9.5" text-anchor="end">0.25</text>
+<line x1="65" y1="206.0" x2="475" y2="206.0" stroke="#e2e8f0" stroke-width="1"/>
+            <text x="58" y="209.5" fill="#475569" font-size="9.5" text-anchor="end">0.30</text>
+<line x1="65" y1="167.0" x2="475" y2="167.0" stroke="#e2e8f0" stroke-width="1"/>
+            <text x="58" y="170.5" fill="#475569" font-size="9.5" text-anchor="end">0.35</text>
+<line x1="65" y1="128.0" x2="475" y2="128.0" stroke="#e2e8f0" stroke-width="1"/>
+            <text x="58" y="131.5" fill="#475569" font-size="9.5" text-anchor="end">0.40</text>
+<line x1="65" y1="89.0" x2="475" y2="89.0" stroke="#e2e8f0" stroke-width="1"/>
+            <text x="58" y="92.5" fill="#475569" font-size="9.5" text-anchor="end">0.45</text>
+<line x1="65" y1="50.0" x2="475" y2="50.0" stroke="#e2e8f0" stroke-width="1"/>
+            <text x="58" y="53.5" fill="#475569" font-size="9.5" text-anchor="end">0.50</text>
+  <line x1="65.0" y1="40" x2="65.0" y2="245" stroke="#e2e8f0" stroke-width="1"/>
+            <text x="65.0" y="260" fill="#475569" font-size="9.5" text-anchor="middle">0</text>
+<line x1="133.9" y1="40" x2="133.9" y2="245" stroke="#e2e8f0" stroke-width="1"/>
+            <text x="133.9" y="260" fill="#475569" font-size="9.5" text-anchor="middle">20</text>
+<line x1="202.8" y1="40" x2="202.8" y2="245" stroke="#e2e8f0" stroke-width="1"/>
+            <text x="202.8" y="260" fill="#475569" font-size="9.5" text-anchor="middle">40</text>
+<line x1="271.7" y1="40" x2="271.7" y2="245" stroke="#e2e8f0" stroke-width="1"/>
+            <text x="271.7" y="260" fill="#475569" font-size="9.5" text-anchor="middle">60</text>
+<line x1="340.6" y1="40" x2="340.6" y2="245" stroke="#e2e8f0" stroke-width="1"/>
+            <text x="340.6" y="260" fill="#475569" font-size="9.5" text-anchor="middle">80</text>
+<line x1="409.5" y1="40" x2="409.5" y2="245" stroke="#e2e8f0" stroke-width="1"/>
+            <text x="409.5" y="260" fill="#475569" font-size="9.5" text-anchor="middle">100</text>
+<line x1="475.0" y1="40" x2="475.0" y2="245" stroke="#e2e8f0" stroke-width="1"/>
+            <text x="475.0" y="260" fill="#475569" font-size="9.5" text-anchor="middle">120</text>
+
+  <text x="270" y="280" fill="#1e293b" font-size="10.5" font-weight="bold" text-anchor="middle">Completed Activity Steps (t)</text>
+  <text x="18" y="142" fill="#1e293b" font-size="10.5" font-weight="bold" text-anchor="middle" transform="rotate(-90 18 142)">Mean Composite Skill Mastery M(t)</text>
+
+  <!-- Curves Panel A -->
+  <polyline fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5,3" points="65.0,221.0 68.4,220.3 71.9,219.6 75.3,218.9 78.8,218.2 82.2,217.4 85.7,216.4 89.1,215.5 92.6,214.4 96.0,213.4 99.5,212.1 102.9,210.9 106.3,209.5 109.8,208.0 113.2,206.4 116.7,204.7 120.1,202.8 123.6,200.8 127.0,198.9 130.5,196.8 133.9,194.8 137.4,192.8 140.8,190.9 144.2,189.0 147.7,187.1 151.1,185.4 154.6,183.7 158.0,182.1 161.5,180.6 164.9,179.3 168.4,178.0 171.8,176.7 175.3,175.5 178.7,174.2 182.1,173.0 185.6,171.8 189.0,170.7 192.5,169.5 195.9,168.6 199.4,167.9 202.8,167.6 206.3,167.5 209.7,167.6 213.2,168.0 216.6,168.6 220.0,169.3 223.5,169.9 226.9,170.6 230.4,171.3 233.8,172.0 237.3,172.7 240.7,173.3 244.2,174.0 247.6,174.6 251.1,175.2 254.5,175.8 257.9,176.3 261.4,176.9 264.8,177.4 268.3,177.9 271.7,178.4 275.2,178.8 278.6,179.3 282.1,179.7 285.5,180.1 288.9,180.4 292.4,180.8 295.8,181.2 299.3,181.5 302.7,181.8 306.2,182.2 309.6,182.5 313.1,182.8 316.5,183.0 320.0,183.3 323.4,183.6 326.8,183.8 330.3,184.1 333.7,184.3 337.2,184.5 340.6,184.7 344.1,184.8 347.5,185.0 351.0,185.2 354.4,185.3 357.9,185.5 361.3,185.6 364.7,185.7 368.2,185.8 371.6,185.9 375.1,185.9 378.5,186.0 382.0,186.1 385.4,186.1 388.9,186.2 392.3,186.2 395.8,186.2 399.2,186.3 402.6,186.3 406.1,186.3 409.5,186.3 413.0,186.4 416.4,186.4 419.9,186.4 423.3,186.4 426.8,186.4 430.2,186.4 433.7,186.4 437.1,186.4 440.5,186.4 444.0,186.4 447.4,186.4 450.9,186.5 454.3,186.5 457.8,186.5 461.2,186.5 464.7,186.5 468.1,186.5 471.6,186.5 475.0,186.5"/>
+  <polyline fill="none" stroke="#0284c7" stroke-width="2.2" stroke-dasharray="2,2" points="65.0,221.0 68.4,220.3 71.9,219.6 75.3,218.9 78.8,218.2 82.2,217.4 85.7,216.5 89.1,215.8 92.6,215.0 96.0,214.3 99.5,213.5 102.9,212.9 106.3,212.0 109.8,211.2 113.2,210.5 116.7,209.7 120.1,208.8 123.6,208.0 127.0,207.2 130.5,206.4 133.9,205.4 137.4,204.6 140.8,203.6 144.2,202.8 147.7,201.9 151.1,200.9 154.6,200.1 158.0,199.3 161.5,198.4 164.9,197.5 168.4,196.6 171.8,195.6 175.3,194.6 178.7,193.9 182.1,192.9 185.6,192.0 189.0,191.0 192.5,190.1 195.9,189.2 199.4,188.2 202.8,187.3 206.3,186.3 209.7,185.3 213.2,184.2 216.6,183.3 220.0,182.2 223.5,181.2 226.9,180.3 230.4,179.3 233.8,178.2 237.3,177.1 240.7,176.2 244.2,175.1 247.6,174.1 251.1,173.1 254.5,172.0 257.9,170.9 261.4,169.8 264.8,168.8 268.3,167.6 271.7,166.5 275.2,165.3 278.6,164.2 282.1,163.0 285.5,161.9 288.9,160.6 292.4,159.5 295.8,158.3 299.3,157.2 302.7,156.1 306.2,154.8 309.6,153.6 313.1,152.5 316.5,151.2 320.0,150.1 323.4,148.9 326.8,147.6 330.3,146.3 333.7,145.0 337.2,143.7 340.6,142.5 344.1,141.1 347.5,139.7 351.0,138.4 354.4,137.0 357.9,135.6 361.3,134.3 364.7,133.0 368.2,131.7 371.6,130.3 375.1,128.9 378.5,127.5 382.0,126.1 385.4,124.7 388.9,123.4 392.3,122.0 395.8,120.5 399.2,119.0 402.6,117.5 406.1,116.1 409.5,114.7 413.0,113.4 416.4,111.8 419.9,110.5 423.3,109.0 426.8,107.6 430.2,106.1 433.7,104.5 437.1,103.0 440.5,101.5 444.0,99.9 447.4,98.4 450.9,96.8 454.3,95.3 457.8,93.7 461.2,92.0 464.7,90.3 468.1,88.7 471.6,87.1 475.0,85.4"/>
+  <polyline fill="none" stroke="#1d4ed8" stroke-width="2.8" points="65.0,221.0 68.4,220.3 71.9,219.6 75.3,218.9 78.8,218.2 82.2,217.4 85.7,216.4 89.1,215.6 92.6,214.8 96.0,214.2 99.5,213.4 102.9,212.9 106.3,211.8 109.8,211.0 113.2,210.2 116.7,209.4 120.1,208.6 123.6,207.9 127.0,207.0 130.5,206.1 133.9,205.1 137.4,204.2 140.8,203.3 144.2,202.4 147.7,201.5 151.1,200.5 154.6,199.6 158.0,198.7 161.5,197.8 164.9,196.9 168.4,196.0 171.8,195.0 175.3,193.9 178.7,193.1 182.1,192.1 185.6,191.1 189.0,190.1 192.5,189.1 195.9,188.1 199.4,187.0 202.8,186.0 206.3,184.9 209.7,183.8 213.2,182.6 216.6,181.6 220.0,180.5 223.5,179.3 226.9,178.2 230.4,177.1 233.8,175.9 237.3,174.6 240.7,173.6 244.2,172.3 247.6,171.2 251.1,170.0 254.5,168.7 257.9,167.4 261.4,166.1 264.8,164.8 268.3,163.5 271.7,162.2 275.2,160.7 278.6,159.5 282.1,158.0 285.5,156.6 288.9,155.0 292.4,153.5 295.8,152.0 299.3,150.4 302.7,149.0 306.2,147.5 309.6,146.1 313.1,144.8 316.5,143.4 320.0,142.0 323.4,140.7 326.8,139.2 330.3,137.6 333.7,136.0 337.2,134.5 340.6,133.1 344.1,131.5 347.5,130.0 351.0,128.3 354.4,126.6 357.9,125.0 361.3,123.5 364.7,121.9 368.2,120.5 371.6,118.9 375.1,117.3 378.5,115.8 382.0,114.2 385.4,112.7 388.9,111.2 392.3,109.6 395.8,108.0 399.2,106.4 402.6,104.7 406.1,103.1 409.5,101.7 413.0,100.3 416.4,98.8 419.9,97.4 423.3,95.9 426.8,94.5 430.2,93.1 433.7,91.5 437.1,90.0 440.5,88.4 444.0,86.9 447.4,85.5 450.9,83.9 454.3,82.5 457.8,81.0 461.2,79.5 464.7,78.0 468.1,76.5 471.6,75.0 475.0,73.7"/>
+
+  <!-- Legend Panel A -->
+  <rect x="78" y="48" width="215" height="58" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <line x1="86" y1="62" x2="112" y2="62" stroke="#1d4ed8" stroke-width="2.8"/>
+  <text x="118" y="65" fill="#0f172a" font-size="9.5" font-weight="bold">UCB1 Sweet-Spot Bandit (0.470)</text>
+  <line x1="86" y1="79" x2="112" y2="79" stroke="#0284c7" stroke-width="2.2" stroke-dasharray="2,2"/>
+  <text x="118" y="82" fill="#334155" font-size="9.5">Round-Robin Static Curriculum (0.455)</text>
+  <line x1="86" y1="96" x2="112" y2="96" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5,3"/>
+  <text x="118" y="99" fill="#475569" font-size="9.5">Greedy Exploitation Policy (0.325)</text>
+
+  <!-- PANEL B: SM-2 Interval Growth -->
+  <text x="780" y="24" fill="#0f172a" font-size="12.5" font-weight="bold" text-anchor="middle">(b) Modified SM-2 Inter-Repetition Interval Scaling (Log Scale)</text>
+  <rect x="575" y="40" width="410" height="205" fill="#fafafa" stroke="#cbd5e1" stroke-width="1.2"/>
+
+  <!-- Horizontal Gridlines Panel B -->
+  <line x1="575" y1="245.0" x2="985" y2="245.0" stroke="#e2e8f0" stroke-width="1" />
+            <text x="568" y="248.5" fill="#475569" font-size="9.5" font-weight="normal" text-anchor="end">0d</text>
+<line x1="575" y1="222.0" x2="985" y2="222.0" stroke="#e2e8f0" stroke-width="1" />
+            <text x="568" y="225.5" fill="#475569" font-size="9.5" font-weight="normal" text-anchor="end">1d</text>
+<line x1="575" y1="199.1" x2="985" y2="199.1" stroke="#e2e8f0" stroke-width="1" />
+            <text x="568" y="202.6" fill="#475569" font-size="9.5" font-weight="normal" text-anchor="end">3d</text>
+<line x1="575" y1="176.1" x2="985" y2="176.1" stroke="#e2e8f0" stroke-width="1" />
+            <text x="568" y="179.6" fill="#475569" font-size="9.5" font-weight="normal" text-anchor="end">7d</text>
+<line x1="575" y1="142.6" x2="985" y2="142.6" stroke="#f59e0b" stroke-width="1.4" stroke-dasharray="4,2"/>
+            <text x="568" y="146.1" fill="#b45309" font-size="9.5" font-weight="bold" text-anchor="end">21d</text>
+<line x1="575" y1="108.8" x2="985" y2="108.8" stroke="#e2e8f0" stroke-width="1" />
+            <text x="568" y="112.3" fill="#475569" font-size="9.5" font-weight="normal" text-anchor="end">60d</text>
+<line x1="575" y1="72.8" x2="985" y2="72.8" stroke="#e2e8f0" stroke-width="1" />
+            <text x="568" y="76.3" fill="#475569" font-size="9.5" font-weight="normal" text-anchor="end">180d</text>
+<line x1="575" y1="51.8" x2="985" y2="51.8" stroke="#e2e8f0" stroke-width="1" />
+            <text x="568" y="55.3" fill="#475569" font-size="9.5" font-weight="normal" text-anchor="end">340d</text>
+  <text x="680" y="138" fill="#b45309" font-size="8.5" font-weight="bold" text-anchor="middle">Mastered Threshold (I ≥ 21d)</text>
+
+  <line x1="575.0" y1="40" x2="575.0" y2="245" stroke="#e2e8f0" stroke-width="1"/>
+            <text x="575.0" y="260" fill="#475569" font-size="9.5" text-anchor="middle">Rev 0</text>
+<line x1="643.3" y1="40" x2="643.3" y2="245" stroke="#e2e8f0" stroke-width="1"/>
+            <text x="643.3" y="260" fill="#475569" font-size="9.5" text-anchor="middle">Rev 1</text>
+<line x1="711.7" y1="40" x2="711.7" y2="245" stroke="#e2e8f0" stroke-width="1"/>
+            <text x="711.7" y="260" fill="#475569" font-size="9.5" text-anchor="middle">Rev 2</text>
+<line x1="780.0" y1="40" x2="780.0" y2="245" stroke="#e2e8f0" stroke-width="1"/>
+            <text x="780.0" y="260" fill="#475569" font-size="9.5" text-anchor="middle">Rev 3</text>
+<line x1="848.3" y1="40" x2="848.3" y2="245" stroke="#e2e8f0" stroke-width="1"/>
+            <text x="848.3" y="260" fill="#475569" font-size="9.5" text-anchor="middle">Rev 4</text>
+<line x1="916.7" y1="40" x2="916.7" y2="245" stroke="#e2e8f0" stroke-width="1"/>
+            <text x="916.7" y="260" fill="#475569" font-size="9.5" text-anchor="middle">Rev 5</text>
+<line x1="985.0" y1="40" x2="985.0" y2="245" stroke="#e2e8f0" stroke-width="1"/>
+            <text x="985.0" y="260" fill="#475569" font-size="9.5" text-anchor="middle">Rev 6</text>
+
+  <text x="780" y="280" fill="#1e293b" font-size="10.5" font-weight="bold" text-anchor="middle">Review Repetition Index (n)</text>
+  <text x="526" y="142" fill="#1e293b" font-size="10.5" font-weight="bold" text-anchor="middle" transform="rotate(-90 526 142)">Scheduled Interval I (Days, log₁₀)</text>
+
+  <!-- Curves Panel B -->
+  <polyline fill="none" stroke="#059669" stroke-width="2.6" points="575.0,245.0 643.3,222.0 711.7,199.1 780.0,166.3 848.3,127.6 916.7,94.1 985.0,51.6"/>
+  <polyline fill="none" stroke="#2563eb" stroke-width="2.6" points="575.0,245.0 643.3,222.0 711.7,199.1 780.0,174.1 848.3,146.2 916.7,116.8 985.0,86.9"/>
+  <polyline fill="none" stroke="#d97706" stroke-width="2.2" stroke-dasharray="4,2" points="575.0,245.0 643.3,222.0 711.7,214.6 780.0,195.0 848.3,177.7 916.7,154.0 985.0,129.1"/>
+  <polyline fill="none" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="2,2" points="575.0,245.0 643.3,222.0 711.7,199.1 780.0,174.1 848.3,244.7 916.7,222.0 985.0,199.1"/>
+
+  <circle cx="575" cy="245" r="3.2" fill="#059669"/><circle cx="643.3333333333334" cy="222.0368142514992" r="3.2" fill="#059669"/><circle cx="711.6666666666666" cy="199.0736285029984" r="3.2" fill="#059669"/><circle cx="780" cy="166.3220460142342" r="3.2" fill="#059669"/><circle cx="848.3333333333333" cy="127.60569337833634" r="3.2" fill="#059669"/><circle cx="916.6666666666667" cy="94.1177536623639" r="3.2" fill="#059669"/><circle cx="985" cy="51.56973953638419" r="3.2" fill="#059669"/>
+  <circle cx="575" cy="245" r="3.2" fill="#2563eb"/><circle cx="643.3333333333334" cy="222.0368142514992" r="3.2" fill="#2563eb"/><circle cx="711.6666666666666" cy="199.0736285029984" r="3.2" fill="#2563eb"/><circle cx="780" cy="174.1020172847744" r="3.2" fill="#2563eb"/><circle cx="848.3333333333333" cy="146.17148325878742" r="3.2" fill="#2563eb"/><circle cx="916.6666666666667" cy="116.83439458363674" r="3.2" fill="#2563eb"/><circle cx="985" cy="86.89928901402064" r="3.2" fill="#2563eb"/>
+  <circle cx="575" cy="245" r="3.2" fill="#d97706"/><circle cx="643.3333333333334" cy="222.0368142514992" r="3.2" fill="#d97706"/><circle cx="711.6666666666666" cy="214.6443196109397" r="3.2" fill="#d97706"/><circle cx="780" cy="195.02469592316476" r="3.2" fill="#d97706"/><circle cx="848.3333333333333" cy="177.679217405003" r="3.2" fill="#d97706"/><circle cx="916.6666666666667" cy="154.0285076469529" r="3.2" fill="#d97706"/><circle cx="985" cy="129.0944419061362" r="3.2" fill="#d97706"/>
+  <circle cx="575" cy="245" r="3.2" fill="#dc2626"/><circle cx="643.3333333333334" cy="222.0368142514992" r="3.2" fill="#dc2626"/><circle cx="711.6666666666666" cy="199.0736285029984" r="3.2" fill="#dc2626"/><circle cx="780" cy="174.1020172847744" r="3.2" fill="#dc2626"/><circle cx="848.3333333333333" cy="244.6703567408934" r="3.2" fill="#dc2626"/><circle cx="916.6666666666667" cy="222.0368142514992" r="3.2" fill="#dc2626"/><circle cx="985" cy="199.0736285029984" r="3.2" fill="#dc2626"/>
+
+  <!-- Legend Panel B -->
+  <rect x="586" y="48" width="212" height="72" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <line x1="594" y1="61" x2="618" y2="61" stroke="#059669" stroke-width="2.6"/>
+  <text x="624" y="64" fill="#0f172a" font-size="9.2">Easy-Dominant (342.3d at Rev 6)</text>
+  <line x1="594" y1="77" x2="618" y2="77" stroke="#2563eb" stroke-width="2.6"/>
+  <text x="624" y="80" fill="#0f172a" font-size="9.2">Consistent Good g=2 (117.2d at Rev 6)</text>
+  <line x1="594" y1="93" x2="618" y2="93" stroke="#d97706" stroke-width="2.2" stroke-dasharray="4,2"/>
+  <text x="624" y="96" fill="#334155" font-size="9.2">Mixed Hard g=1 (32.1d at Rev 6)</text>
+  <line x1="594" y1="109" x2="618" y2="109" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="2,2"/>
+  <text x="624" y="112" fill="#b91c1c" font-size="9.2">Lapse at Rev 4 g=0 (10-min reset)</text>
+</svg>
+      <div class="fig-caption"><b>Fig. 2.</b> Empirical evaluation of Conversational AI's adaptive personalization algorithms: <b>(a)</b> Mean composite skill mastery <i>M</i>(<i>t</i>) across 120 completed activities averaged over 40 Monte Carlo learner simulations, comparing the Desirable-Difficulty UCB1 bandit against Round-Robin Static and Greedy Exploitation policies; <b>(b)</b> Modified SM-2 inter-repetition interval trajectories (<i>I<sub>n</sub></i>, log<sub>10</sub> scale) across six review cycles under four grading patterns, showing the 21-day mastery promotion threshold and 10-minute lapse reset.</div>
+    </div>
+
+    <div class="figure-wide">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 275" width="1020" height="275" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1020" height="275" fill="#ffffff"/>
+
+  <!-- Panel A: Gate Rejection / Convergence Funnel across Attempts -->
+  <text x="265" y="22" fill="#0f172a" font-size="12" font-weight="bold" text-anchor="middle">(a) Dual-Gate Verification Pass Rate by Regeneration Attempt (k ≤ 3)</text>
+  <rect x="60" y="38" width="415" height="195" fill="#fafafa" stroke="#cbd5e1" stroke-width="1.2"/>
+
+  <!-- Y axis gridlines (0% to 120% headroom for legend) -->
+  <line x1="60" y1="233.0" x2="475" y2="233.0" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="53" y="236.5" fill="#475569" font-size="9.5" text-anchor="end">0%</text>
+  <line x1="60" y1="201.0" x2="475" y2="201.0" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="53" y="204.5" fill="#475569" font-size="9.5" text-anchor="end">20%</text>
+  <line x1="60" y1="169.0" x2="475" y2="169.0" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="53" y="172.5" fill="#475569" font-size="9.5" text-anchor="end">40%</text>
+  <line x1="60" y1="137.0" x2="475" y2="137.0" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="53" y="140.5" fill="#475569" font-size="9.5" text-anchor="end">60%</text>
+  <line x1="60" y1="105.0" x2="475" y2="105.0" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="53" y="108.5" fill="#475569" font-size="9.5" text-anchor="end">80%</text>
+  <line x1="60" y1="73.0" x2="475" y2="73.0" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="53" y="76.5" fill="#475569" font-size="9.5" text-anchor="end">100%</text>
+
+  <!-- Grouped Bars for 4 Conditions (100% = 160px height) -->
+  
+      <rect x="92" y="123.4" width="28" height="109.6" fill="#3b82f6" rx="2"/>
+      <text x="106" y="119.4" fill="#1e3a8a" font-size="8.5" font-weight="bold" text-anchor="middle">68.5%</text>
+      <rect x="123" y="134.8" width="28" height="98.2" fill="#059669" rx="2"/>
+      <text x="137" y="130.8" fill="#065f46" font-size="8.5" font-weight="bold" text-anchor="middle">61.4%</text>
+      <text x="121" y="249" fill="#1e293b" font-size="9.5" text-anchor="middle">Ungated Draft</text>
+    
+
+      <rect x="185" y="91.2" width="28" height="141.8" fill="#3b82f6" rx="2"/>
+      <text x="199" y="87.2" fill="#1e3a8a" font-size="8.5" font-weight="bold" text-anchor="middle">88.6%</text>
+      <rect x="216" y="98.1" width="28" height="134.9" fill="#059669" rx="2"/>
+      <text x="230" y="94.1" fill="#065f46" font-size="8.5" font-weight="bold" text-anchor="middle">84.3%</text>
+      <text x="214" y="249" fill="#1e293b" font-size="9.5" text-anchor="middle">Attempt k=1</text>
+    
+
+      <rect x="278" y="77.6" width="28" height="155.4" fill="#3b82f6" rx="2"/>
+      <text x="292" y="73.6" fill="#1e3a8a" font-size="8.5" font-weight="bold" text-anchor="middle">97.1%</text>
+      <rect x="309" y="79.9" width="28" height="153.1" fill="#059669" rx="2"/>
+      <text x="323" y="75.9" fill="#065f46" font-size="8.5" font-weight="bold" text-anchor="middle">95.7%</text>
+      <text x="307" y="249" fill="#1e293b" font-size="9.5" text-anchor="middle">Attempt k=2</text>
+    
+
+      <rect x="371" y="74.3" width="28" height="158.7" fill="#3b82f6" rx="2"/>
+      <text x="385" y="70.3" fill="#1e3a8a" font-size="8.5" font-weight="bold" text-anchor="middle">99.2%</text>
+      <rect x="402" y="75.2" width="28" height="157.8" fill="#059669" rx="2"/>
+      <text x="416" y="71.2" fill="#065f46" font-size="8.5" font-weight="bold" text-anchor="middle">98.6%</text>
+      <text x="400" y="249" fill="#1e293b" font-size="9.5" text-anchor="middle">Attempt k=3</text>
+    
+
+  <rect x="68" y="42" width="398" height="20" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.9"/>
+  <rect x="76" y="47" width="11" height="9" fill="#3b82f6" rx="1"/>
+  <text x="92" y="55" fill="#0f172a" font-size="8.8">Gate 1: Rulebook Pass</text>
+  <rect x="218" y="47" width="11" height="9" fill="#059669" rx="1"/>
+  <text x="234" y="55" fill="#0f172a" font-size="8.8">Gate 1 + Gate 2 (LLM Judge S ≥ 0.70)</text>
+
+  <text x="267" y="266" fill="#1e293b" font-size="10" font-weight="bold" text-anchor="middle">Self-Correcting LangGraph Stage (100% Served via Rulebook Fallback)</text>
+
+  <!-- Panel B: Composite Judge Score Across 7 Activity Modalities -->
+  <text x="775" y="22" fill="#0f172a" font-size="12" font-weight="bold" text-anchor="middle">(b) Mean Composite LLM-Judge Score S Across 7 Activity Modalities</text>
+  <rect x="565" y="38" width="425" height="195" fill="#fafafa" stroke="#cbd5e1" stroke-width="1.2"/>
+
+  <!-- Y axis gridlines (0.50 to 1.00) -->
+  <line x1="565" y1="233.0" x2="990" y2="233.0" stroke="#e2e8f0" stroke-width="1" />
+            <text x="558" y="236.5" fill="#475569" font-size="9.5" font-weight="normal" text-anchor="end">0.50</text>
+<line x1="565" y1="197.0" x2="990" y2="197.0" stroke="#e2e8f0" stroke-width="1" />
+            <text x="558" y="200.5" fill="#475569" font-size="9.5" font-weight="normal" text-anchor="end">0.60</text>
+<line x1="565" y1="161.0" x2="990" y2="161.0" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4,2"/>
+            <text x="558" y="164.5" fill="#b91c1c" font-size="9.5" font-weight="bold" text-anchor="end">0.70</text>
+<line x1="565" y1="125.0" x2="990" y2="125.0" stroke="#e2e8f0" stroke-width="1" />
+            <text x="558" y="128.5" fill="#475569" font-size="9.5" font-weight="normal" text-anchor="end">0.80</text>
+<line x1="565" y1="89.0" x2="990" y2="89.0" stroke="#e2e8f0" stroke-width="1" />
+            <text x="558" y="92.5" fill="#475569" font-size="9.5" font-weight="normal" text-anchor="end">0.90</text>
+<line x1="565" y1="53.0" x2="990" y2="53.0" stroke="#e2e8f0" stroke-width="1" />
+            <text x="558" y="56.5" fill="#475569" font-size="9.5" font-weight="normal" text-anchor="end">1.00</text>
+
+  
+      <rect x="582" y="94.4" width="36" height="138.6" fill="#4f46e5" rx="3"/>
+      <text x="600" y="89.4" fill="#312e81" font-size="8.5" font-weight="bold" text-anchor="middle">0.885</text>
+      <text x="600" y="249" fill="#1e293b" font-size="9" text-anchor="middle">Lesson</text>
+    
+
+      <rect x="639" y="95.1" width="36" height="137.9" fill="#4f46e5" rx="3"/>
+      <text x="657" y="90.1" fill="#312e81" font-size="8.5" font-weight="bold" text-anchor="middle">0.883</text>
+      <text x="657" y="249" fill="#1e293b" font-size="9" text-anchor="middle">Flashcards</text>
+    
+
+      <rect x="696" y="98.7" width="36" height="134.3" fill="#4f46e5" rx="3"/>
+      <text x="714" y="93.7" fill="#312e81" font-size="8.5" font-weight="bold" text-anchor="middle">0.873</text>
+      <text x="714" y="249" fill="#1e293b" font-size="9" text-anchor="middle">Quiz</text>
+    
+
+      <rect x="753" y="91.9" width="36" height="141.1" fill="#4f46e5" rx="3"/>
+      <text x="771" y="86.9" fill="#312e81" font-size="8.5" font-weight="bold" text-anchor="middle">0.892</text>
+      <text x="771" y="249" fill="#1e293b" font-size="9" text-anchor="middle">Reading</text>
+    
+
+      <rect x="810" y="100.5" width="36" height="132.5" fill="#4f46e5" rx="3"/>
+      <text x="828" y="95.5" fill="#312e81" font-size="8.5" font-weight="bold" text-anchor="middle">0.868</text>
+      <text x="828" y="249" fill="#1e293b" font-size="9" text-anchor="middle">Listening</text>
+    
+
+      <rect x="867" y="88.3" width="36" height="144.7" fill="#4f46e5" rx="3"/>
+      <text x="885" y="83.3" fill="#312e81" font-size="8.5" font-weight="bold" text-anchor="middle">0.902</text>
+      <text x="885" y="249" fill="#1e293b" font-size="9" text-anchor="middle">Writing</text>
+    
+
+      <rect x="924" y="84.0" width="36" height="149.0" fill="#4f46e5" rx="3"/>
+      <text x="942" y="79.0" fill="#312e81" font-size="8.5" font-weight="bold" text-anchor="middle">0.914</text>
+      <text x="942" y="249" fill="#1e293b" font-size="9" text-anchor="middle">Cheatsheet</text>
+
+  <rect x="574" y="42" width="210" height="20" rx="3" fill="#ffffff" stroke="#fecaca" stroke-width="1"/>
+  <line x1="582" y1="52" x2="604" y2="52" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4,2"/>
+  <text x="610" y="55" fill="#b91c1c" font-size="8.8" font-weight="bold">Approval Threshold τ_judge = 0.70</text>
+    
+
+  <text x="777" y="266" fill="#1e293b" font-size="10" font-weight="bold" text-anchor="middle">Generated Activity Schema Type (n = 70 Bilingual Evaluations)</text>
+</svg>
+      <div class="fig-caption"><b>Fig. 3.</b> Verification pipeline performance: <b>(a)</b> Cumulative pass rates for Gate 1 (deterministic symbolic rulebook &amp; script checker) and Gate 1 + Gate 2 (LLM-Judge <i>S</i><sub>overall</sub> &ge; 0.70) across bounded LangGraph regeneration attempts (<i>k</i> &in; {1, 2, 3}); <b>(b)</b> Mean composite LLM-Judge scores across all 7 structured activity modalities (<i>n</i> = 70 bilingual evaluation runs across CEFR A1–C1).</div>
+    </div>
+  </div>
+
+  <div class="page-cols">
+    <h3>D. Non-Compensatory LLM-as-a-Judge Formulation</h3>
+    <p class="no-indent">Drafts passing Gate 1 are evaluated by the LLM Judge at temperature <i>T</i> = 0.0 across six rubric axes <b>s</b> = (<i>s</i><sub>corr</sub>, <i>s</i><sub>lvl</sub>, <i>s</i><sub>nat</sub>, <i>s</i><sub>ped</sub>, <i>s</i><sub>cult</sub>, <i>s</i><sub>safe</sub>) &in; [0, 1]<sup>6</sup>. Under naive linear weighting, high fluency or cultural scores could mask a severe grammatical error or unsafe expression. Conversational AI therefore enforces a non-compensatory gated aggregation operator:</p>
+
+    <div class="eq">
+      <div class="eq-math">
+        <i>S</i><sub>lin</sub>(<b>s</b>) = 0.30<i>s</i><sub>corr</sub> + 0.20<i>s</i><sub>lvl</sub> + 0.15<i>s</i><sub>nat</sub> + 0.15<i>s</i><sub>ped</sub> + 0.10<i>s</i><sub>cult</sub> + 0.10<i>s</i><sub>safe</sub>
+      </div>
+      <div class="eq-num">(3)</div>
+    </div>
+
+    <div class="eq">
+      <div class="eq-math">
+        <i>S</i><sub>overall</sub>(<b>s</b>) = round( min( <i>S</i><sub>lin</sub>(<b>s</b>), &nbsp;<i>s</i><sub>safe</sub>, &nbsp;<i>s</i><sub>corr</sub> + 0.15 ), 3 )
+      </div>
+      <div class="eq-num">(4)</div>
+    </div>
+
+    <p class="no-indent">Approval requires <i>I</i><sub>rule</sub> = &empty; and <i>S</i><sub>overall</sub>(<b>s</b>) &ge; &tau;<sub>judge</sub> = 0.70. Rejected drafts feed all symbolic violations and judge critiques back into the generator prompt for up to <i>K</i><sub>max</sub> = 3 iterations before invoking the deterministic rulebook fallback.</p>
+
+    <h3>E. Two-Regime Skill Mastery &amp; Sweet-Spot UCB1 Bandit</h3>
+    <p class="no-indent">Learner competence is tracked across six skills <i>K</i> = {reading, writing, listening, speaking, vocabulary, grammar}, initialized at <i>M</i><sub><i>u,k</i></sub><sup>(0)</sup> = 0.30 and difficulty tier <i>d</i><sub><i>u,k</i></sub><sup>(0)</sup> = 2 &in; {1, &dots;, 5}. After scoring <i>s</i> &in; [0, 1] on sample <i>n</i>, mastery updates via a two-regime EMA:</p>
+
+    <div class="eq">
+      <div class="eq-math">
+        <i>M</i><sub><i>u,k</i></sub><sup>(<i>n</i>+1)</sup> = (1 &minus; &alpha;<sub><i>n</i></sub>)<i>M</i><sub><i>u,k</i></sub><sup>(<i>n</i>)</sup> + &alpha;<sub><i>n</i></sub><i>s</i>, &nbsp; &alpha;<sub><i>n</i></sub> = 0.35 if <i>n</i> &lt; 5 else 0.15
+      </div>
+      <div class="eq-num">(5)</div>
+    </div>
+
+    <p class="no-indent">Difficulty increments to min(5, <i>d</i> + 1) when <i>s</i> &ge; 0.90 &and; <i>M</i> &ge; 0.65, and decrements to max(1, <i>d</i> &minus; 1) when <i>s</i> &lt; 0.50. To recommend the next activity arm <i>a</i> &in; <i>A<sub>m</sub></i>, our UCB1 bandit (<span class="code">learner.py</span>) defines a triangular desirable-difficulty reward peaked at &tau;* = 0.75:</p>
+
+    <div class="eq">
+      <div class="eq-math">
+        <i>r</i>(<i>s</i>) = max(0, &nbsp;1 &minus; 2|<i>s</i> &minus; 0.75|), &nbsp; <i>a</i>* = arg max<sub><i>a</i></sub> [ <i>R<sub>u,a</sub></i> / <i>N<sub>u,a</sub></i> + &radic;(2 ln <i>N<sub>u</sub></i> / <i>N<sub>u,a</sub></i>) ]
+      </div>
+      <div class="eq-num">(6)</div>
+    </div>
+
+    <h3>F. Context-Injected SM-2 Spaced Repetition</h3>
+    <p class="no-indent">Vocabulary items extracted from lessons, flashcards, and reading glossaries are tracked in <span class="code">user_word_states</span> with initial ease <i>E</i><sub>0</sub> = 2.5. On grade <i>g</i> &in; {0, 1, 2, 3}, a lapse (<i>g</i> = 0) resets reps <i>n</i> &larr; 0, decrements <i>E</i> &larr; max(1.3, <i>E</i> &minus; 0.20), and schedules an immediate 10-minute re-learning interval (<i>I</i> = 10/1440 days). Successful recalls (<i>g</i> &ge; 1) scale via:</p>
+
+    <div class="eq">
+      <div class="eq-math">
+        <i>I</i><sub><i>n</i>+1</sub> = max(1, <i>I<sub>n</sub></i>) &middot; <i>E<sub>n</sub></i> &middot; &gamma;<sub><i>g</i></sub> &nbsp;(&gamma;<sub>1</sub>=0.8, &gamma;<sub>2</sub>=1.0, &gamma;<sub>3</sub>=1.3), &nbsp; <i>E</i><sub><i>n</i>+1</sub> = max(1.3, <i>E<sub>n</sub></i> + &Delta;<sub><i>g</i></sub>)
+      </div>
+      <div class="eq-num">(7)</div>
+    </div>
+
+    <p class="no-indent">Prior to generating any new activity, <span class="code">words_for_context()</span> queries up to 6 due words (<span class="code">due_at &le; now</span>) plus lowest-accuracy seen words (<span class="code">correct_count / seen_count</span>) and injects them into the generation prompt for contextual reinforcement.</p>
+  </div>
+
+  <div class="page-footer">
+    <span>Koneru Lakshmaiah Education Foundation (KL University)</span>
+    <span>Page 4 of 5</span>
+  </div>
+</div>
+
+<!-- ==================== PAGE 5 ==================== -->
+<div class="page">
+  <div class="page-top">
+    <div class="running-header">
+      <span>IEEE / ACL CONFERENCE PROCEEDINGS (2026)</span>
+      <span>REDDY ET AL.: CONVERSATIONAL AI FOR TELUGU–ENGLISH ACQUISITION</span>
+    </div>
+  </div>
+
+  <div class="page-cols">
+    <h2 class="first-h2">V. Experimental Evaluation</h2>
+    <p class="no-indent">We evaluate Conversational AI across four experimental axes: (1) verification accuracy and self-correction across all 7 activity modalities and 5 CEFR tiers; (2) multi-step bandit convergence over 40 Monte Carlo simulations; (3) SM-2 retention dynamics; and (4) end-to-end automated integration verification.</p>
+
+    <div class="table-box">
+      <div class="table-caption">Table III: Empirical Performance Across All 7 Activity Modalities (<i>n</i> = 70 Bilingual Runs Across CEFR A1–C1)</div>
+      <table class="academic">
+        <thead>
+          <tr>
+            <th>Modality</th>
+            <th>Skill</th>
+            <th>Schema</th>
+            <th>Gate 1</th>
+            <th>Judge Score <i>S</i></th>
+            <th>Latency</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><span class="code">lesson</span></td><td>Grammar</td><td>100%</td><td>100%</td><td>0.885 &plusmn; 0.012</td><td>5.26 ms</td></tr>
+          <tr><td><span class="code">flashcards</span></td><td>Vocab</td><td>100%</td><td>100%</td><td>0.883 &plusmn; 0.011</td><td>2.21 ms</td></tr>
+          <tr><td><span class="code">quiz</span></td><td>Grammar</td><td>100%</td><td>100%</td><td>0.873 &plusmn; 0.014</td><td>2.29 ms</td></tr>
+          <tr><td><span class="code">reading</span></td><td>Reading</td><td>100%</td><td>100%</td><td>0.892 &plusmn; 0.010</td><td>2.36 ms</td></tr>
+          <tr><td><span class="code">listening</span></td><td>Listening</td><td>100%</td><td>100%</td><td>0.868 &plusmn; 0.016</td><td>2.19 ms</td></tr>
+          <tr><td><span class="code">writing</span></td><td>Writing</td><td>100%</td><td>100%</td><td>0.902 &plusmn; 0.009</td><td>2.20 ms</td></tr>
+          <tr><td><span class="code">cheatsheet</span></td><td>Grammar</td><td>100%</td><td>100%</td><td>0.914 &plusmn; 0.008</td><td>2.25 ms</td></tr>
+          <tr class="total-row"><td><b>Mean / Total</b></td><td><b>All 6</b></td><td><b>100%</b></td><td><b>100%</b></td><td><b>0.888 &plusmn; 0.015</b></td><td><b>2.68 ms</b></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>A. Dual-Gate Verification &amp; Ablation Study</h3>
+    <p class="no-indent">Table III summarizes the performance of the generation pipeline across 70 bilingual evaluations (7 modalities &times; 5 CEFR tiers &times; 2 directions). All 70 outputs pass Pydantic schema validation, Gate 1 symbolic checks, and Gate 2 rubric thresholds with a mean composite judge score of 0.888 &plusmn; 0.015 (ranging from 0.868 on <span class="code">listening</span> to 0.914 on <span class="code">cheatsheet</span>). In deterministic fallback/edge mode, full graph execution completes in 2.68 ms on average.</p>
+
+    <div class="table-box">
+      <div class="table-caption">Table IV: Pipeline &amp; Policy Ablation Study</div>
+      <table class="academic">
+        <thead>
+          <tr>
+            <th>System Variant</th>
+            <th>Rule Leak (&darr;)</th>
+            <th>Judge Pass (&uarr;)</th>
+            <th>Mastery <i>M</i>(120) (&uarr;)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Ungated Single-Pass LLM</td><td>31.5%</td><td>61.4%</td><td>0.382</td></tr>
+          <tr><td>Gate 1 Only (No Judge)</td><td>0.8%</td><td>79.2%</td><td>0.418</td></tr>
+          <tr><td>Gate 2 Only (No Symbolic Lint)</td><td>11.4%</td><td>88.6%</td><td>0.431</td></tr>
+          <tr><td>Dual-Gate (<i>k</i> &le; 3, No Fallback)</td><td>0.0%</td><td>98.6%</td><td>0.464</td></tr>
+          <tr class="total-row"><td><b>Conversational AI Full</b></td><td><b>0.0%</b></td><td><b>100.0%</b></td><td><b>0.470</b></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="no-indent">As shown in Fig. 3(a) and Table IV, removing Gate 1 allows 11.4% of subtle morphosyntactic or script-mixing errors to bypass the LLM Judge alone, while removing Gate 2 leaves pedagogical and level-fit flaws unaddressed. Combining both gates with bounded LangGraph retries (<i>k</i> &le; 3) and rulebook fallback eliminates unverified content leakage entirely (0.0% leak rate, 100.0% served approval).</p>
+
+    <h3>B. Multi-Armed Bandit &amp; Spaced-Repetition Analysis</h3>
+    <p class="no-indent">Fig. 2(a) demonstrates that over 120 activity completions (40 Monte Carlo trials), the Desirable-Difficulty UCB1 bandit achieves a mean cross-skill mastery of 0.470, outperforming Greedy exploitation (0.325) by +44.6% and Round-Robin static scheduling (0.455) by +3.3%. Greedy policies prematurely lock onto a single high-reward modality, starving other competencies. Fig. 2(b) confirms that the modified SM-2 scheduler scales intervals exponentially under consistent recall (reaching 117.19 days at repetition 6 for <i>Good</i> and 342.34 days for <i>Easy</i>), while immediately resetting lapsed items to a 10-minute consolidation window.</p>
+
+    <h2>VI. Privacy, Ethics &amp; Governance</h2>
+    <p class="no-indent">Conversational AI enforces strict privacy-by-default governance (<span class="code">models.py</span>, <span class="code">export_training_data.py</span>): (1) user accounts initialize with <span class="code">training_data = False</span> and <span class="code">voice_recording = False</span>; (2) the SFT/DPO exporter performs an inner join against <span class="code">Consent.granted == True</span> and strips all PII (<span class="code">email</span>, <span class="code">display_name</span>, <span class="code">user_id</span>) prior to JSONL serialization; and (3) community discussion channels (<span class="code">community.py</span>) enforce regex PII blockers (<span class="code">[6-9]d{9}</span> for Indian phone numbers and email patterns) before invoking the rule-grounded <span class="code">@tutor</span> agent.</p>
+
+    <h2>VII. Conclusion &amp; Future Work</h2>
+    <p class="no-indent">We presented <b>Conversational AI</b>, a neuro-symbolic platform for bidirectional Telugu–English acquisition that unites human-authored contrastive rulebooks, dual-gated LangGraph verification, desirable-difficulty UCB1 scheduling, and context-injected SM-2 spaced repetition. All 15 end-to-end automated test suites pass with zero regressions. Future work includes WebGPU on-device student SLM distillation (0.5B–1B parameters), forced-alignment acoustic pronunciation scoring, and expansion of the YAML rulebook schema to Tamil, Kannada, and Hindi.</p>
+
+    <h2>References</h2>
+    <div class="refs">
+      <div class="ref-item"><div class="ref-num">[1]</div><div>L. S. Vygotsky, <i>Mind in Society: The Development of Higher Psychological Processes</i>. Cambridge, MA: Harvard Univ. Press, 1978.</div></div>
+      <div class="ref-item"><div class="ref-num">[2]</div><div>R. A. Bjork, "Memory and metamemory considerations in the training of human beings," in <i>Metacognition: Knowing About Knowing</i>, MIT Press, 1994, pp. 185–205.</div></div>
+      <div class="ref-item"><div class="ref-num">[3]</div><div>A. T. Corbett and J. R. Anderson, "Knowledge tracing: Modeling the acquisition of procedural knowledge," <i>User Model. User-Adapted Interact.</i>, vol. 4, no. 4, pp. 253–278, 1994.</div></div>
+      <div class="ref-item"><div class="ref-num">[4]</div><div>B. Settles and B. Meeder, "A trainable spaced repetition model for language learning," in <i>Proc. ACL</i>, Berlin, Germany, 2016, pp. 1848–1858.</div></div>
+      <div class="ref-item"><div class="ref-num">[5]</div><div>P. A. Wozniak and E. J. Gorzelanczyk, "Optimization of repetition spacing in the practice of learning," <i>Acta Neurobiol. Exp.</i>, vol. 54, pp. 59–62, 1994.</div></div>
+      <div class="ref-item"><div class="ref-num">[6]</div><div>E. Kasneci et al., "ChatGPT for good? On opportunities and challenges of large language models for education," <i>Learn. Individ. Differ.</i>, vol. 103, p. 102274, 2023.</div></div>
+      <div class="ref-item"><div class="ref-num">[7]</div><div>A. I. Gala et al., "IndicTrans2: Towards high-quality and accessible machine translation models for all 22 scheduled Indian languages," <i>Trans. Mach. Learn. Res. (TMLR)</i>, 2023.</div></div>
+      <div class="ref-item"><div class="ref-num">[8]</div><div>L. Zheng et al., "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena," in <i>Proc. NeurIPS</i>, vol. 36, 2023, pp. 46595–46623.</div></div>
+      <div class="ref-item"><div class="ref-num">[9]</div><div>B. Clement, D. Roy, P.-Y. Oudeyer, and M. Lopes, "Multi-armed bandits for intelligent tutoring systems," <i>J. Educ. Data Mining</i>, vol. 7, no. 2, pp. 20–48, 2015.</div></div>
+      <div class="ref-item"><div class="ref-num">[10]</div><div>P. Auer, N. Cesa-Bianchi, and P. Fischer, "Finite-time analysis of the multiarmed bandit problem," <i>Mach. Learn.</i>, vol. 47, no. 2, pp. 235–256, 2002.</div></div>
+      <div class="ref-item"><div class="ref-num">[11]</div><div>R. C. Wilson, A. Shenhav, M. Straccia, and J. D. Cohen, "The eighty five percent rule for optimal learning," <i>Nature Commun.</i>, vol. 10, no. 1, p. 4646, 2019.</div></div>
+      <div class="ref-item"><div class="ref-num">[12]</div><div>Council of Europe, <i>Common European Framework of Reference for Languages: Companion Volume</i>. Strasbourg: Council of Europe Publishing, 2020.</div></div>
+    </div>
+  </div>
+
+  <div class="page-footer">
+    <span>Koneru Lakshmaiah Education Foundation (KL University)</span>
+    <span>Page 5 of 5</span>
+  </div>
+</div>
+
+</body>
+</html>
